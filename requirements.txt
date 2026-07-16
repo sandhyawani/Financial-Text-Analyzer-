@@ -1,3 +1,4 @@
 pandas
-metaplotlib
-
+matplotlib
+streamlit
+textblob

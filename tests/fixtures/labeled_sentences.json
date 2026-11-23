@@ -1,0 +1,82 @@
+[
+  {
+    "sentence": "A clear budget helps a household manage money each month.",
+    "labels": ["Money Concept"]
+  },
+  {
+    "sentence": "A stable income can cover rent and recurring expenses.",
+    "labels": ["Money Concept"]
+  },
+  {
+    "sentence": "Cash flow shows what enters and leaves a business.",
+    "labels": ["Money Concept"]
+  },
+  {
+    "sentence": "An asset can generate income over time.",
+    "labels": ["Assets vs Liabilities", "Money Concept"]
+  },
+  {
+    "sentence": "Debt is a liability that can create future costs.",
+    "labels": ["Assets vs Liabilities", "Financial Lesson Explanation"]
+  },
+  {
+    "sentence": "A productive asset may pay dividends to its owner.",
+    "labels": ["Assets vs Liabilities", "Investment Advice"]
+  },
+  {
+    "sentence": "Diversifying a portfolio can reduce investment risk.",
+    "labels": ["Investment Advice"]
+  },
+  {
+    "sentence": "Compound interest changes the value of long-term savings.",
+    "labels": ["Investment Advice"]
+  },
+  {
+    "sentence": "The investor returned home before sunset.",
+    "labels": []
+  },
+  {
+    "sentence": "Build wealth by owning productive assets.",
+    "labels": ["Assets vs Liabilities", "Wealth Creation"]
+  },
+  {
+    "sentence": "Passive income can support a financial freedom plan.",
+    "labels": ["Money Concept", "Wealth Creation"]
+  },
+  {
+    "sentence": "Create a weekly routine for reading novels.",
+    "labels": []
+  },
+  {
+    "sentence": "You should compare fees before choosing an investment.",
+    "labels": ["Investment Advice", "Financial Lesson Explanation"]
+  },
+  {
+    "sentence": "High expenses can reduce savings because less money remains.",
+    "labels": ["Money Concept", "Financial Lesson Explanation"]
+  },
+  {
+    "sentence": "An asset is defined as a resource that can create value.",
+    "labels": ["Assets vs Liabilities", "Financial Lesson Explanation"]
+  },
+  {
+    "sentence": "The rich invest early, whereas the poor sometimes wait.",
+    "labels": ["Investment Advice", "Financial Lesson Explanation"]
+  },
+  {
+    "sentence": "The rich and poor children attended the same school.",
+    "labels": []
+  },
+  {
+    "sentence": "Please water the flowers because the soil is dry.",
+    "labels": []
+  },
+  {
+    "sentence": "Keep your paperwork organized before moving offices.",
+    "labels": []
+  },
+  {
+    "sentence": "A salary can grow by negotiating and learning new skills.",
+    "labels": ["Money Concept"]
+  }
+]

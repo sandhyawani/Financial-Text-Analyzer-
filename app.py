@@ -7,24 +7,15 @@ import streamlit as st
 
 from data_validation import load_analysis_csv
 
-# =========================
-# PAGE CONFIG
-# =========================
 st.set_page_config(
     page_title="Financial Advice Intelligence System",
     page_icon="💡",
     layout="wide"
 )
 
-# =========================
-# PATHS
-# =========================
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 CSV_PATH = os.path.join(BASE_DIR, "output", "csv", "rich_dad_analysis_output.csv")
 
-# =========================
-# HEADER
-# =========================
 st.markdown(
     """
     <h1 style="text-align:center;">💡 Financial Advice Intelligence System</h1>
@@ -37,18 +28,12 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-# =========================
-# LOAD DATA
-# =========================
 if not os.path.exists(CSV_PATH):
     st.error("❌ Analysis CSV not found. Run backend first.")
     st.stop()
 
 df = pd.read_csv(CSV_PATH)
 
-# =========================
-# SIDEBAR FILTERS
-# =========================
 st.sidebar.header("🔍 Filters")
 
 category_filter = st.sidebar.multiselect(
@@ -75,9 +60,6 @@ filtered_df = df[
     (df["Risk Level"].isin(risk_filter))
 ]
 
-# =========================
-# KPI METRICS
-# =========================
 st.subheader("📊 Key Decision Metrics")
 
 c1, c2, c3, c4 = st.columns(4)
@@ -98,9 +80,6 @@ c4.metric(
 
 st.markdown("---")
 
-# =========================
-# 🔥 TOP PRACTICAL ADVICE
-# =========================
 st.subheader("🔥 Top Practical Advice (What You Can Actually Do)")
 
 top_practical = filtered_df[
@@ -121,14 +100,8 @@ else:
         height=320
     )
 
-# =========================
-# TWO-COLUMN LAYOUT
-# =========================
 left, right = st.columns(2)
 
-# =========================
-# ⚠️ HIGH RISK ADVICE
-# =========================
 with left:
     st.subheader("⚠️ High-Risk Advice (Read Carefully)")
 
@@ -149,9 +122,6 @@ with left:
             height=300
         )
 
-# =========================
-# 🚩 MISLEADING / HYPE
-# =========================
 with right:
     st.subheader("🚩 Potentially Misleading / Hype Advice")
 
@@ -174,15 +144,9 @@ with right:
 
 st.markdown("---")
 
-# =========================
-# 📄 FULL DATA
-# =========================
 with st.expander("📄 View Full Filtered Dataset"):
     st.dataframe(filtered_df, use_container_width=True)
 
-# =========================
-# ⬇️ DOWNLOAD
-# =========================
 st.download_button(
     "⬇️ Download Filtered CSV",
     filtered_df.to_csv(index=False),

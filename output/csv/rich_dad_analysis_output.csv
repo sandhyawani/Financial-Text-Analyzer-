@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Category,Chapter,Sentence No,Matched Pattern,Sentence,Score
 Money Concept,0,0,keyword,What The Rich Teach Their Kids About Money - That The Poor And Middle Class Do Not!,2
 Money Concept,0,4,keyword,What The Rich Teach Their Kids About Money- That The Poor And Middle Class Do Not!,2
@@ -1428,3 +1429,1159 @@ Money Concept,0,4825,keyword,"To be a B or I, you must be able to control the di
 Financial Lesson Explanation,0,4825,Advice / Principle,"To be a B or I, you must be able to control the direction of your cash flow.",5
 Wealth Creation,0,4826,keyword,This book is written for people who are ready to make changes in their lives to move beyond job security and begin to build their own pipelines to achieve financial freedom.,4
 Money Concept,0,4830,keyword,"Unfortunately, our schools are still in the Industrial Age and still prepare students for only the left side of the CASHFLOW Quadrant.",2
+=======
+Category,Chapter,Sentence No,Sentence,Score,Sentiment,Actionability,Risk Level,Hype Flag,Practical Strength
+Money Concept,0,0,What The Rich Teach Their Kids About Money ,2,Positive,Unclear,Unknown Risk,Normal,1.22
+Financial Lesson,0,17,"expert assistance is required, the services of a professional should be sought.",5,Neutral,Unclear,Unknown Risk,Normal,3.67
+Assets vs Liabilities,0,18,publisher specifically disclaim any liability that is incurred from the use or application of,3,Neutral,Unclear,Unknown Risk,Normal,2.33
+Money Concept,0,19,"Copyright  2011 by CASHFLOW Technologies, Inc.",2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,0,23,"CASHFLOW, Rich Dad, Rich Dad Advisors, ESBI, and are registered trademarks of",2,Positive,Unclear,Unknown Risk,Normal,1.83
+Investment Advice,0,32,What the Rich Invest in That the Poor and Middle Class Do Not,3,Neutral,Actionable Advice,Medium Risk,Normal,2.18
+Money Concept,0,44,Rich Dads Who Took My Money?,2,Positive,Unclear,Unknown Risk,Normal,0.92
+Money Concept,0,45,Why Slow Investors Lose and Fast Money Wins!,2,Neutral,Unclear,Unknown Risk,Normal,0.97
+Money Concept,0,47,The Secrets About Money  That You Dont Learn In School!,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,0,48,Learn How Money Works and Become a Rich Kid,2,Positive,Unclear,Unknown Risk,Normal,1.38
+Financial Lesson,0,50,Ten RealLife Lessons Every Entrepreneur Should Know,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Money Concept,0,53,The 8 New Rules of Money,2,Positive,Unclear,Unknown Risk,Normal,0.76
+Money Concept,1,63,Lesson 1 The Rich Dont Work for Money....................................................9,2,Positive,Unclear,Unknown Risk,Normal,1.22
+Money Concept,5,67,Lesson 5 The Rich Invent Money................................................................91,2,Positive,Unclear,Unknown Risk,Normal,0.92
+Money Concept,6,68,Lesson 6 Work to LearnDont Work for Money.....................................115,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,0,90,both were struggling with money and families.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,0,91,different points of view about money.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,0,92,"For example, one dad would say, The love of money is the root",2,Positive,Unclear,Unknown Risk,Normal,2.17
+Money Concept,0,93,"The other said, The lack of money is the root of all evil.",2,Negative,Unclear,Unknown Risk,Normal,2.26
+Money Concept,0,98,"particularly about money, was so extreme that I grew curious and",2,Neutral,Unclear,Unknown Risk,Normal,1.25
+Money Concept,0,110,the middle class struggles in debt is that the subject of money is,2,Neutral,Unclear,High Risk,Normal,1.56
+Money Concept,0,112,Most of us learn about money from,2,Positive,Unclear,Unknown Risk,Normal,1.17
+Money Concept,0,113,So what can poor parents tell their child about money?,2,Negative,Unclear,Unknown Risk,Normal,1.56
+Money Concept,0,116,"Sadly, money is not taught in schools.",2,Negative,Unclear,Unknown Risk,Normal,1.17
+Money Concept,0,127,"money continues to be left to parentsmost of whom will be, or",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Financial Lesson,0,128,"Because I had two influential fathers, I learned from both of",5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Financial Lesson,0,139,not mean that you should buy everything you want.,5,Positive,Actionable Advice,Unknown Risk,Normal,2.89
+Financial Lesson,0,141,"Hed say, My brain gets stronger every day because I exercise",5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Money Concept,0,142,"The stronger it gets, the more money I can make.",2,Positive,Unclear,Unknown Risk,Normal,1.67
+Wealth Creation,0,151,and proper mental exercise increases your chances for wealth.,4,Neutral,Unclear,Unknown Risk,Normal,2.1
+Financial Lesson,0,153,One dad thought that the rich should pay more in,5,Positive,Unclear,Unknown Risk,Normal,3.99
+Financial Lesson,0,159,"One dad said, The reason Im not rich is because I have you",5,Negative,Unclear,Unknown Risk,Normal,4.29
+Financial Lesson,0,160,"The other said, The reason I must be rich is because I have",5,Positive,Unclear,Unknown Risk,Normal,4.06
+Money Concept,0,161,One encouraged talking about money and business at the dinner,2,Neutral,Unclear,Medium Risk,Normal,1.11
+Money Concept,0,162,"table, while the other forbade the subject of money to be discussed",2,Negative,Unclear,Unknown Risk,Normal,1.53
+Money Concept,0,163,"One said, When it comes to money, play it safe.",2,Positive,Unclear,Unknown Risk,Normal,1.67
+Investment Advice,0,165,"One believed, Our home is our largest investment and our",3,Neutral,Unclear,Medium Risk,Normal,1.67
+Assets vs Liabilities,0,166,"The other believed, My house is a liability, and if your",3,Negative,Unclear,Unknown Risk,Normal,2.06
+Investment Advice,0,167,"house is your largest investment, youre in trouble.",3,Negative,Unclear,Medium Risk,Normal,1.6
+Wealth Creation,0,189,business and financial plans so I could create jobs.,4,Neutral,Actionable Advice,Medium Risk,Normal,2.0
+Money Concept,0,200,"My poor dad would say, Im not interested in money, or",2,Negative,Unclear,Unknown Risk,Normal,1.54
+Money Concept,0,201,"My rich dad always said, Money is power.",2,Positive,Unclear,Unknown Risk,Potentially Misleading,1.22
+Financial Lesson,0,206,"between being poor poor dad was poor, not because of the",5,Negative,Unclear,Unknown Risk,Normal,4.28
+Money Concept,0,207,"amount of money he earned, which was",2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Financial Lesson,0,208,"significant, but because of his thoughts",5,Positive,Unclear,Unknown Risk,Normal,2.29
+Money Concept,0,219,"money works, and to learn how to have it work for me.",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Financial Lesson,0,235,Because it was grassy and wanted wear,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Financial Lesson,0,242,I doubted if I should ever come back.,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Money Concept,0,250,"about money was a painful decision, but it was a decision that shaped",2,Negative,Unclear,Unknown Risk,Normal,2.46
+Money Concept,0,256,Money is one form of power.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,0,258,"Money comes and goes, but if you have the education about",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,0,259,"how money works, you gain power over it and can begin building",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Financial Lesson,0,260,The reason positive thinking alone does not work is because,5,Positive,Unclear,Unknown Risk,Normal,3.41
+Money Concept,0,261,"most people went to school and never learned how money works, so",2,Positive,Unclear,Unknown Risk,Potentially Misleading,2.0
+Money Concept,0,262,they spend their lives working for money.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Financial Lesson,0,263,"Because I was only nine years old when I started, the lessons my rich",5,Positive,Unclear,Unknown Risk,Normal,4.5
+Money Concept,1,271,The poor and the middle class work for money.,2,Negative,Unclear,Unknown Risk,Normal,1.2
+Money Concept,1,272,The rich have money work for them.,2,Positive,Unclear,Unknown Risk,Normal,1.07
+Financial Lesson,1,276,"Because today Jimmys mom drove up in their new Cadillac, and",5,Positive,Unclear,Unknown Risk,Normal,3.47
+Financial Lesson,1,279,invited because we were poor kids.,5,Negative,Unclear,Unknown Risk,Normal,2.33
+Financial Lesson,1,289,"Because my family lived on one side of the street, I went",5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Financial Lesson,1,305,"were because all the other boys had new baseball gloves, new bicycles,",5,Neutral,Unclear,Unknown Risk,Normal,3.5
+Money Concept,1,309,So what do we do to make money?,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,1,316,"was good, because it inspired us to keep thinking of a way to make",5,Positive,Unclear,Unknown Risk,Normal,6.61
+Financial Lesson,1,367,This should be a good batch.,5,Positive,Unclear,Unknown Risk,Normal,2.83
+Financial Lesson,1,392,Because I chose to be a schoolteacher.,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Money Concept,1,394,but I really dont know how to make money.,2,Positive,Unclear,Unknown Risk,Normal,1.2
+Money Concept,1,403,"you know how to make money, my dad replied.",2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,1,452,"I asked my dad if he would teach us to make money, Mike said.",2,Neutral,Unclear,Unknown Risk,Normal,1.56
+Money Concept,1,467,Mike says you want to learn to make money?,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Financial Lesson,1,500,"widely used, and the stores could not close their doors because of the",5,Neutral,Unclear,Unknown Risk,Normal,3.97
+Money Concept,1,510,"then, so I usually spent my money on comic books and went home.",2,Neutral,Unclear,Unknown Risk,Normal,1.55
+Money Concept,1,512,agreed to work only because I wanted to learn to make money from,2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Financial Lesson,1,512,agreed to work only because I wanted to learn to make money from,5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Financial Lesson,1,528,was violating child labor laws and should be investigated.,5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Money Concept,1,557,You want all the money and dont take care of your,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Financial Lesson,1,567,I should notify the government about you.,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Financial Lesson,1,571,So what do you have to say?,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Financial Lesson,1,611,because you were such a nice hardworking guy.,5,Positive,Unclear,Unknown Risk,Normal,2.89
+Money Concept,1,622,one of them has asked me what I know about money.,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,1,623,"a job and a paycheck, but never to teach them about money.",2,Neutral,Unclear,Unknown Risk,Potentially Misleading,1.33
+Money Concept,1,624,"will spend the best years of their lives working for money, not really",2,Positive,Unclear,Unknown Risk,Normal,2.09
+Money Concept,1,626,"So when Mike told me you wanted to learn how to make money,",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Financial Lesson,1,634,"If you think Im the problem, then you have to",5,Neutral,Vague / Motivational Advice,Unknown Risk,Normal,2.78
+Money Concept,1,651,"they do, waiting for a raise thinking that more money will solve their",2,Positive,Unclear,Unknown Risk,Normal,2.17
+Money Concept,1,664,lesson number one The poor and the middle class work for money.,2,Negative,Unclear,Unknown Risk,Normal,1.6
+Money Concept,1,665,rich have money work for them.,2,Positive,Unclear,Unknown Risk,Normal,0.92
+Money Concept,1,674,My rich dad wanted me to learn how money works so I,2,Positive,Unclear,Unknown Risk,Normal,1.83
+Financial Lesson,1,680,"simply accepted it, I would have to tell you that I could not teach you.",5,Neutral,Unclear,Unknown Risk,Normal,4.17
+Money Concept,1,683,"When it comes to money, most people want to play it safe and feel",2,Positive,Unclear,Unknown Risk,Normal,2.33
+Financial Lesson,1,686,Some people say I exploit people because,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Financial Lesson,1,688,But dont you feel you should pay them more?,5,Positive,Unclear,Unknown Risk,Normal,3.75
+Money Concept,1,689,"And besides, more money will not solve their",2,Positive,Unclear,Unknown Risk,Normal,1.33
+Money Concept,1,690,"He makes a lot of money, and he",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,1,691,"Most people, given more money, only get into",2,Positive,Unclear,Unknown Risk,Normal,1.19
+Money Concept,1,695,he still has money problems because he never learned anything about,2,Neutral,Unclear,Unknown Risk,Potentially Misleading,1.22
+Financial Lesson,1,695,he still has money problems because he never learned anything about,5,Neutral,Unclear,Unknown Risk,Potentially Misleading,3.06
+Money Concept,1,696,"On top of that, he believes in working for money.",2,Positive,Unclear,Unknown Risk,Normal,1.67
+Money Concept,1,700,"But if you want to learn how to have money work for you, then I will",2,Neutral,Unclear,Unknown Risk,Normal,1.78
+Financial Lesson,1,703,"No, said rich dad, simply because its easier to learn to work for",5,Positive,Unclear,Unknown Risk,Normal,4.29
+Money Concept,1,704,"money, especially if fear is your primary emotion when the subject of",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,1,709,"of being fired, the fear of not having enough money, and the fear of",2,Neutral,Unclear,Unknown Risk,Normal,1.56
+Money Concept,1,711,Most people become a slave to money,2,Positive,Unclear,Unknown Risk,Normal,1.17
+Money Concept,1,713,Learning to have money work for you is a completely different,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,1,724,once to ask for more money?,2,Positive,Unclear,Unknown Risk,Normal,1.0
+Money Concept,1,725,"If you choose to work for money, that is what life will be like, said",2,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,1,740,Learning how to have money work,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,1,743,I already know that my study of money will,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Financial Lesson,1,744,"continue over my lifetime, simply because the more I find out, the",5,Positive,Unclear,Unknown Risk,Normal,4.17
+Financial Lesson,1,745,more I find out I need to know.,5,Positive,Unclear,Unknown Risk,Normal,3.33
+Money Concept,1,748,Then they wonder why they have money problems.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,1,749,that more money will solve the problem and dont realize that its their,2,Positive,Unclear,Unknown Risk,Normal,2.17
+Financial Lesson,1,751,So my dad has tax problems because he doesnt understand,5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Money Concept,1,753,how to have money work for you.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,1,755,you still have the passion to learn about money.,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,1,757,One day they wake up with big money,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,1,759,knowing how to work for money instead of studying how to have,2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,1,763,"You said you wanted to learn to not work for money, so Im not going",2,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,1,770,"living room, working for money and hoping I dont fire them.",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,1,771,"your dad, earning lots of money only to be in debt up to his eyeballs,",2,Neutral,Unclear,High Risk,Normal,1.67
+Money Concept,1,772,hoping more money will solve the problem.,2,Positive,Unclear,Unknown Risk,Normal,1.17
+Money Concept,1,783,Lesson 1 The Rich Dont Work for Money,2,Positive,Unclear,Unknown Risk,Normal,1.22
+Money Concept,1,806,"money, clinging to the illusion of job security and looking forward to a",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Financial Lesson,1,813,I may sound unkind because Im doing my best to point something out,5,Positive,Unclear,Unknown Risk,Normal,6.14
+Financial Lesson,1,815,something most people never have the benefit of seeing because their,5,Positive,Unclear,Unknown Risk,Potentially Misleading,4.58
+Money Concept,1,829,I couldnt imagine earning that kind of money.,2,Positive,Unclear,Unknown Risk,Normal,1.42
+Financial Lesson,1,847,price because of human emotions named,5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,1,848,"without money motivates us to work hard, and then once we get that",2,Negative,Unclear,Unknown Risk,Normal,1.87
+Money Concept,1,852,Offer them more money and they continue the cycle by,2,Positive,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,1,863,You dont have to say it,5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,1,872,"They feel the fear so they go to work, hoping that money will soothe",2,Neutral,Unclear,Unknown Risk,Normal,1.56
+Money Concept,1,874,"to work, hoping again that money will calm their fears, and again it",2,Positive,Unclear,Unknown Risk,Normal,1.88
+Money Concept,1,875,"Fear keeps them in this trap of working, earning money,",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,1,876,"working, earning money, hoping the fear will go away.",2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Financial Lesson,1,891,"Not just to be rich, because",5,Positive,Unclear,Unknown Risk,Normal,2.29
+Money Concept,1,897,So people also work for money,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,1,898,They desire money for the joy they think it can buy.,2,Positive,Actionable Advice,Unknown Risk,Normal,2.2
+Money Concept,1,899,"But the joy that money brings is often shortlived, and they soon need",2,Positive,Unclear,Unknown Risk,Normal,2.6
+Money Concept,1,900,"more money for more joy, more pleasure, more comfort, and more",2,Positive,Unclear,Unknown Risk,Normal,1.89
+Money Concept,1,901,"So they keep working, thinking money will soothe their souls",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Financial Lesson,1,905,"people are rich isnt because of desire, but because of fear.",5,Positive,Unclear,Unknown Risk,Normal,4.2
+Money Concept,1,906,"that money can eliminate the fear of being poor, so they amass tons of it,",2,Negative,Unclear,Unknown Risk,Normal,2.33
+Money Concept,1,908,Now they fear losing the money.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,1,916,if they lost all their money.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,1,918,although they look rich and have more money.,2,Positive,Unclear,Unknown Risk,Normal,1.28
+Money Concept,1,921,is just as psychotic as being attached to money.,2,Negative,Unclear,Unknown Risk,Normal,1.5
+Money Concept,1,926,"Seeing the money, the derelict came over immediately,",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,1,931,"If they werent interested in money, then why are they working?",2,Positive,Unclear,Unknown Risk,Normal,1.53
+Money Concept,1,934,"the countless times my own dad said, Im not interested in money.",2,Positive,Unclear,Unknown Risk,Normal,1.54
+Financial Lesson,1,936,I work because I love my job.,5,Positive,Unclear,Unknown Risk,Normal,2.92
+Money Concept,1,937,work for money until all traces of fear,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,1,947,"When a person says, I need to find",5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Money Concept,1,949,"But people do need money if they have bills to pay, I said.",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,1,954,"money arises, instead of immediately running out to get a job, they",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Financial Lesson,1,964,You mean my dad says that because hes afraid?,5,Negative,Unclear,Unknown Risk,Normal,3.64
+Money Concept,1,966,money and wont fit into society.,2,Positive,Unclear,Unknown Risk,Normal,0.93
+Money Concept,1,973,"I want to teach you to master the power of money, instead of",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,1,975,"learn it, you become a slave to money.",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,1,985,interested in just teaching you to make a pile of money.,2,Positive,Unclear,Unknown Risk,Normal,1.53
+Money Concept,1,996,how to handle money or his fear of it.,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,1,999,So youve been talking about the fear of not having money.,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,1,1000,does the desire for money affect our thinking?,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,1,1006,"live their lives chasing paychecks, pay raises and job security because",5,Positive,Unclear,Unknown Risk,Normal,3.47
+Money Concept,1,1020,people with lots of money often have more fear the richer they get.,2,Positive,Unclear,Unknown Risk,Normal,2.17
+Money Concept,1,1021,"Money is the carrot, the illusion.",2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,1,1040,"money, thinking that it will buy you things that will make you happy",2,Positive,Actionable Advice,Unknown Risk,Normal,2.6
+Money Concept,1,1047,Ive seen how money runs peoples lives.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,1,1048,Please dont let money run your life.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Financial Lesson,1,1051,So what does ignorance have to do with greed and fear?,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Money Concept,1,1052,Because it is ignorance about money that causes so much greed,2,Positive,Unclear,Unknown Risk,Normal,1.47
+Financial Lesson,1,1052,Because it is ignorance about money that causes so much greed,5,Positive,Unclear,Unknown Risk,Normal,3.67
+Money Concept,1,1054,"wanting more money to better provide for his family, raises his fees.",2,Positive,Unclear,Unknown Risk,Normal,2.0
+Financial Lesson,1,1057,"Because the doctors raise their fees, the attorneys",5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Financial Lesson,1,1058,"Because the attorneys fees have gone up, schoolteachers",5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Financial Lesson,1,1064,because we havent learned from history.,5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,1,1067,"In an educated society with a wellrun government, prices should",5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Financial Lesson,1,1069,Prices go up because of greed and fear caused by ignorance.,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Money Concept,1,1070,"taught people about money, there would be more money and lower",2,Positive,Unclear,Unknown Risk,Normal,1.83
+Money Concept,1,1071,"But schools focus only on teaching people to work for money,",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Financial Lesson,1,1078,I know this because I hire beancounters.,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Money Concept,1,1085,"resisted your emotions when I tempted you with more money, you",2,Positive,Unclear,Unknown Risk,Normal,1.83
+Money Concept,1,1091,"you go with me, youll let go of the idea of working for money and",2,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,1,1092,instead learn to have money work for you.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,1,1098,Instead of just getting up and going to work because not having the,5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Money Concept,1,1099,"money to pay your bills is scaring you, ask yourself, Is working harder",2,Neutral,Unclear,Unknown Risk,Normal,1.59
+Money Concept,1,1113,"Money controls their lives, or should I say the fear and",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Financial Lesson,1,1113,"Money controls their lives, or should I say the fear and",5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Money Concept,1,1115,"They get up every day and go work for money, not taking the time to",2,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,1,1125,"lead, thinking we were making money, we were very close to thinking",2,Positive,Unclear,Unknown Risk,Normal,1.6
+Money Concept,1,1126,The problem was that creating money is legal,2,Positive,Unclear,Unknown Risk,Normal,1.07
+Money Concept,1,1128,"legal ways to create money from nothing, he told us.",2,Positive,Actionable Advice,Unknown Risk,Normal,1.33
+Wealth Creation,1,1128,"legal ways to create money from nothing, he told us.",4,Positive,Actionable Advice,Unknown Risk,Normal,2.67
+Money Concept,1,1129,Rich dad went on to explain that the rich know that money is an,2,Positive,Unclear,Unknown Risk,Normal,2.14
+Money Concept,1,1132,greed that the illusion of money is held together by billions of people,2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,1,1133,who believe that money is real.,2,Positive,Vague / Motivational Advice,Unknown Risk,Normal,0.8
+Financial Lesson,1,1134,is only because of the illusion of confidence and the ignorance of the,5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Money Concept,1,1142,because they will continue to believe that money is real and that the,2,Positive,Vague / Motivational Advice,Unknown Risk,Normal,1.73
+Financial Lesson,1,1142,because they will continue to believe that money is real and that the,5,Positive,Vague / Motivational Advice,Unknown Risk,Normal,4.33
+Money Concept,1,1150,making money far beyond what I could ever pay you.,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,1,1152,"opportunities because theyre looking for money and security, so thats",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Financial Lesson,1,1152,"opportunities because theyre looking for money and security, so thats",5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Money Concept,1,1165,was that I didnt have any money to buy comic books.,2,Positive,Actionable Advice,Unknown Risk,Normal,1.53
+Financial Lesson,1,1204,But rich dad was excited because,5,Positive,Unclear,Unknown Risk,Normal,2.29
+Money Concept,1,1206,had learned our first lesson so well We learned to make money work,2,Positive,Unclear,Unknown Risk,Normal,1.81
+Money Concept,1,1208,to use our imaginations to identify an opportunity to make money.,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,1,1211,"part was that our business generated money for us, even when we",2,Neutral,Unclear,Medium Risk,Normal,1.33
+Money Concept,1,1212,"Instead of paying us money, rich dad had given us so much more.",2,Positive,Unclear,Unknown Risk,Normal,2.08
+Money Concept,2,1213,Its not how much money you make.,2,Positive,Unclear,Unknown Risk,Normal,0.93
+Money Concept,2,1214,Its how much money you keep.,2,Positive,Unclear,Unknown Risk,Normal,0.8
+Wealth Creation,2,1226,"wealth grows automatically, staying ahead of inflation.",4,Neutral,Unclear,Unknown Risk,Normal,1.56
+Financial Lesson,2,1232,What should I do to prepare my children?,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Money Concept,2,1247,living for five years on borrowed money.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,2,1258,"are too focused on money and not on their greatest wealth, their",2,Positive,Unclear,Unknown Risk,Normal,2.67
+Wealth Creation,2,1258,"are too focused on money and not on their greatest wealth, their",4,Positive,Unclear,Unknown Risk,Normal,5.33
+Money Concept,2,1261,"If they think money will solve problems, they will have a rough ride.",2,Neutral,Vague / Motivational Advice,Unknown Risk,Normal,1.59
+Money Concept,2,1262,Intelligence solves problems and produces money.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,2,1263,financial intelligence is money soon gone.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,2,1264,"Most people fail to realize that in life, its not how much money",2,Neutral,Unclear,Unknown Risk,Normal,1.54
+Money Concept,2,1272,"accountant took his money, and he was forced to work at a car",2,Negative,Unclear,Unknown Risk,Normal,1.88
+Financial Lesson,2,1273,He was fired from the car wash because,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Money Concept,2,1279,"them that in the long run, its not how much money you make.",2,Neutral,Unclear,Unknown Risk,Normal,1.55
+Financial Lesson,2,1284,"If you want to be rich, you need to be financially literate.",5,Positive,Unclear,Unknown Risk,Normal,3.96
+Financial Lesson,2,1287,while my rich dad stressed the need to master financial literacy.,5,Positive,Unclear,Unknown Risk,Normal,3.63
+Wealth Creation,2,1288,"If you are going to build the Empire State Building, the first thing",4,Positive,Actionable Advice,Unknown Risk,Normal,3.61
+Financial Lesson,2,1289,you need to do is dig a deep hole and pour a strong foundation.,5,Positive,Unclear,Unknown Risk,Normal,4.73
+Wealth Creation,2,1290,"you are going to build a home in the suburbs, all you need to do is",4,Neutral,Actionable Advice,Unknown Risk,Normal,3.56
+Financial Lesson,2,1290,"you are going to build a home in the suburbs, all you need to do is",5,Neutral,Actionable Advice,Unknown Risk,Normal,4.44
+Wealth Creation,2,1293,"rich, are trying to build an Empire State Building on a sixinch slab.",4,Positive,Actionable Advice,Unknown Risk,Normal,3.97
+Financial Lesson,2,1302,possible because we were taught to pour a strong financial foundation,5,Positive,Unclear,Unknown Risk,Normal,3.5
+Money Concept,2,1312,"understood the simple drawings, the jargon, the movement of money,",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Financial Lesson,2,1315,middle class acquire sophisticated accounting analysis because,5,Positive,Unclear,Unknown Risk,Normal,2.43
+Financial Lesson,2,1317,not as sophisticated because my empire,5,Positive,Unclear,Unknown Risk,Normal,2.5
+Wealth Creation,2,1321,drawings helped guide two little boys in building great sums of wealth,4,Positive,Unclear,Unknown Risk,Normal,3.48
+Assets vs Liabilities,2,1323,Rule 1 You must know the difference between an asset,3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,2,1323,Rule 1 You must know the difference between an asset,5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Assets vs Liabilities,2,1324,"and a liability, and buy assets.",3,Neutral,Actionable Advice,Unknown Risk,Normal,1.0
+Financial Lesson,2,1325,"If you want to be rich, this is all you need to know.",5,Positive,Unclear,Unknown Risk,Normal,4.97
+Assets vs Liabilities,2,1328,financially because they do not know the difference between an asset,3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Financial Lesson,2,1328,financially because they do not know the difference between an asset,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Assets vs Liabilities,2,1330,"liabilities that they think are assets, said rich dad.",3,Positive,Vague / Motivational Advice,Unknown Risk,Normal,2.06
+Assets vs Liabilities,2,1339,"You mean all we need to know is what an asset is, acquire them,",3,Negative,Unclear,Unknown Risk,Normal,3.06
+Financial Lesson,2,1339,"You mean all we need to know is what an asset is, acquire them,",5,Negative,Unclear,Unknown Risk,Normal,5.1
+Financial Lesson,2,1341,Because people do not know the difference,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Assets vs Liabilities,2,1342,between an asset and a liability.,3,Neutral,Unclear,Unknown Risk,Normal,1.0
+Assets vs Liabilities,2,1345,It took rich dad only a few minutes to explain what assets and,3,Neutral,Unclear,Unknown Risk,Normal,2.29
+Financial Lesson,2,1347,simplicity of the idea escapes them because they have been educated,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Assets vs Liabilities,2,1355,Why would someone buy an asset that was really,3,Positive,Actionable Advice,Unknown Risk,Normal,1.8
+Financial Lesson,2,1357,We focus on the word literacy and not financial literacy.,5,Neutral,Actionable Advice,Unknown Risk,Normal,2.78
+Assets vs Liabilities,2,1358,What defines something to be an asset or a liability are not words.,3,Neutral,Unclear,Unknown Risk,Normal,2.17
+Assets vs Liabilities,2,1359,"In fact, if you really want to be confused, look up the words asset",3,Neutral,Unclear,Unknown Risk,Normal,2.57
+Money Concept,2,1360,An asset puts money the definition may sound good to a,2,Positive,Unclear,Unknown Risk,Normal,1.89
+Assets vs Liabilities,2,1360,An asset puts money the definition may sound good to a,3,Positive,Unclear,Unknown Risk,Normal,2.84
+Money Concept,2,1362,"A liability takes money person, it makes no sense.",2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Assets vs Liabilities,2,1362,"A liability takes money person, it makes no sense.",3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Assets vs Liabilities,2,1364,"To us young boys, rich dad said, What defines an asset are not",3,Positive,Unclear,Unknown Risk,Normal,2.68
+Assets vs Liabilities,2,1366,an asset from a hole in the ground.,3,Neutral,Unclear,Unknown Risk,Normal,1.33
+Assets vs Liabilities,2,1371,"And I also heard, The rich acquire assets, and the poor and",3,Neutral,Unclear,Unknown Risk,Normal,2.02
+Assets vs Liabilities,2,1372,Here is how to tell the difference between an asset and a liability.,3,Neutral,Unclear,Unknown Risk,Normal,2.17
+Money Concept,2,1376,This is the cashflow pattern of an asset,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Assets vs Liabilities,2,1376,This is the cashflow pattern of an asset,3,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,2,1377,"The top part of the diagram is an Income Statement, often called",2,Positive,Unclear,Unknown Risk,Normal,2.0
+Money Concept,2,1378,It measures income and expenses money,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Assets vs Liabilities,2,1380,Its called that because its supposed to balance assets against liabilities.,3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Financial Lesson,2,1380,Its called that because its supposed to balance assets against liabilities.,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Money Concept,2,1382,"Income Statement and the Balance Sheet, and it is vital to understand",2,Neutral,Unclear,Unknown Risk,Normal,1.47
+Money Concept,2,1384,assets put money in your pocket.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Assets vs Liabilities,2,1384,assets put money in your pocket.,3,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,2,1385,This is the cashflow pattern of a liability,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Assets vs Liabilities,2,1385,This is the cashflow pattern of a liability,3,Neutral,Unclear,Unknown Risk,Normal,1.33
+Assets vs Liabilities,2,1386,"Now that assets and liabilities have been defined through pictures,",3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,2,1388,something that puts money in my pocket.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,2,1389,that takes money out of my pocket.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Financial Lesson,2,1390,This is really all you need to,5,Positive,Unclear,Unknown Risk,Normal,2.33
+Assets vs Liabilities,2,1391,"If you want to be rich, simply spend your life buying assets.",3,Positive,Unclear,Unknown Risk,Normal,2.38
+Assets vs Liabilities,2,1392,"you want to be poor or middle class, spend your life buying liabilities.",3,Negative,Unclear,Unknown Risk,Normal,2.6
+Financial Lesson,2,1396,The rich are rich because they are more literate in different areas,5,Positive,Unclear,Unknown Risk,Normal,4.38
+Wealth Creation,2,1398,"maintain your wealth, its important to be financially literate, in words",4,Positive,Unclear,Unknown Risk,Normal,2.93
+Financial Lesson,2,1403,"However, this effort is for naught because",5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Assets vs Liabilities,2,1404,they spend their lives buying liabilities instead of assets.,3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Money Concept,2,1405,This is the cashflow pattern of a poor person,2,Negative,Unclear,Unknown Risk,Normal,1.4
+Money Concept,2,1406,This is the cashflow pattern of a person in the middle class,2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,2,1407,This is the cashflow pattern of a rich person,2,Positive,Unclear,Unknown Risk,Normal,1.38
+Money Concept,2,1413,is to illustrate the flaw in believing that money will solve all problems.,2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Financial Lesson,2,1415,"quicker, or where they should start.",5,Neutral,Actionable Advice,Unknown Risk,Normal,1.67
+Money Concept,2,1417,But more money will often not solve the problem.,2,Positive,Unclear,Unknown Risk,Normal,1.5
+Money Concept,2,1418,Money often makes obvious our tragic human,2,Negative,Unclear,Unknown Risk,Normal,0.97
+Money Concept,2,1424,Money only accentuates the cashflow pattern running in your,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,2,1427,"saying, A fool and his money is one big party.",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,2,1430,make money with our professional skills.,2,Neutral,Unclear,Unknown Risk,Normal,0.73
+Financial Lesson,2,1433,bright student would go on to be a medical doctor because it was the,5,Positive,Unclear,Unknown Risk,Normal,5.25
+Money Concept,2,1439,"queens, or CEOs because that is where the fame, money, and prestige",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Financial Lesson,2,1439,"queens, or CEOs because that is where the fame, money, and prestige",5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Financial Lesson,2,1443,"Because students leave school without financial skills, millions",5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Money Concept,2,1446,"What is missing from their education is not how to make money, but",2,Negative,Unclear,Unknown Risk,Normal,1.73
+Money Concept,2,1448,"the money once you make it, how to keep people from taking it from",2,Neutral,Unclear,Unknown Risk,Normal,1.56
+Money Concept,2,1449,"you, how to keep it longer, and how to make that money work hard",2,Negative,Unclear,Unknown Risk,Normal,2.01
+Financial Lesson,2,1451,because they dont understand cash flow.,5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,2,1453,people often work harder than they need to because they learned how,5,Neutral,Unclear,Unknown Risk,Normal,3.67
+Money Concept,2,1454,"to work hard, but not how to have their money work hard for them.",2,Negative,Unclear,Unknown Risk,Normal,2.01
+Money Concept,2,1458,are saving money because two can live as cheaply as one.,2,Positive,Unclear,Unknown Risk,Normal,1.55
+Financial Lesson,2,1458,are saving money because two can live as cheaply as one.,5,Positive,Unclear,Unknown Risk,Normal,3.88
+Money Concept,2,1460,money to buy their dream home so they can have kids.,2,Neutral,Actionable Advice,Unknown Risk,Normal,1.22
+Financial Lesson,2,1461,"two incomes, and they begin to focus on their careers.",5,Neutral,Actionable Advice,Unknown Risk,Normal,2.78
+Money Concept,2,1464,"think its income tax, but for most Americans, their highest tax is",2,Positive,Vague / Motivational Advice,Unknown Risk,Normal,2.0
+Financial Lesson,2,1467,really 15 percent since the employer must match the Social Security,5,Positive,Unclear,Unknown Risk,Normal,3.41
+Money Concept,2,1468,"In essence, it is money the employer cant pay you.",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,2,1469,"of that, you still have to pay income tax on the amount deducted from",2,Neutral,Unclear,Unknown Risk,Normal,1.56
+Financial Lesson,2,1469,"of that, you still have to pay income tax on the amount deducted from",5,Neutral,Unclear,Unknown Risk,Normal,3.89
+Money Concept,2,1470,"your wages for Social Security tax, income you never received because",2,Neutral,Unclear,Unknown Risk,Potentially Misleading,1.26
+Financial Lesson,2,1470,"your wages for Social Security tax, income you never received because",5,Neutral,Unclear,Unknown Risk,Potentially Misleading,3.16
+Assets vs Liabilities,2,1476,"All of a sudden, they wake up and their liabilities column is",3,Neutral,Unclear,Unknown Risk,Normal,2.0
+Assets vs Liabilities,2,1481,"calls and says their greatest asset, their home, has appreciated in",3,Positive,Unclear,Unknown Risk,Normal,2.93
+Financial Lesson,2,1482,"Because their credit is so good, the company offers a billconsolidation loan and tells them the intelligent thing to do is clear",5,Positive,Unclear,High Risk,Normal,8.71
+Financial Lesson,2,1488,Their payments go down because they,5,Negative,Unclear,Unknown Risk,Normal,1.93
+Financial Lesson,2,1497,hear what I have to say.,5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,2,1500,to spend the money they do have.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Assets vs Liabilities,2,1502,and not understanding the difference between an asset and a liability.,3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Money Concept,2,1503,More money seldom solves someones money problems.,2,Positive,Unclear,Unknown Risk,Normal,1.17
+Financial Lesson,2,1509,"trillions of dollars on weapons and, because of this, is a powerful",5,Positive,Unclear,Unknown Risk,Normal,4.33
+Money Concept,2,1510,The jewel symbolizes the power of money.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,2,1518,"fully understanding money, the vast majority of people allow its",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Financial Lesson,2,1522,They do things because everybody else does them.,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Money Concept,2,1536,"for anything, be it sports, relationships, careers, or money.",2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Assets vs Liabilities,2,1539,popular trends Your home is an asset.,3,Positive,Unclear,Unknown Risk,Normal,1.87
+Financial Lesson,2,1544,"Occasionally, we all need to look in the mirror and be true to",5,Positive,Unclear,Unknown Risk,Normal,4.24
+Financial Lesson,2,1556,to do it this way because thats the way everyone else does it.,5,Neutral,Unclear,Unknown Risk,Potentially Misleading,3.61
+Financial Lesson,2,1566,"But because of this, Mike and I couldnt go along with the",5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Money Concept,2,1575,"the real world, or why we never studied money and how it worked.",2,Positive,Unclear,Unknown Risk,Potentially Misleading,1.73
+Money Concept,2,1576,"To the latter question, we often got the answer that money was not",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,2,1577,"important, that if we excelled in our education, the money would",2,Positive,Unclear,Unknown Risk,Normal,1.71
+Money Concept,2,1578,"The more we knew about the power of money, the more",2,Positive,Unclear,Unknown Risk,Normal,1.83
+Money Concept,2,1581,we did begin to argue about money.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,2,1583,had a far better foundation with money than both my parents.,2,Positive,Unclear,Unknown Risk,Normal,1.59
+Investment Advice,2,1586,One day my dad told me that our home was his greatest investment.,3,Positive,Unclear,Medium Risk,Normal,4.33
+Investment Advice,2,1588,thought a house was not a good investment.,3,Negative,Unclear,Medium Risk,Normal,1.8
+Assets vs Liabilities,2,1591,"dad thought his house was an asset, and the other dad thought it was",3,Negative,Unclear,Unknown Risk,Normal,2.62
+Assets vs Liabilities,2,1602,realize it wouldnt be an asset.,3,Neutral,Unclear,Unknown Risk,Normal,1.0
+Assets vs Liabilities,2,1603,It would be a liability since it would,3,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,2,1604,take money out of our pocket.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Financial Lesson,2,1606,people to agree with it because your home is an emotional thing,5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Money Concept,2,1607,"and when it comes to money, high emotions tend to lower financial",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,2,1608,I know from personal experience that money has a way,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,2,1623,"If all your money is tied up in your house, you may be forced",2,Negative,Unclear,Unknown Risk,Normal,2.02
+Money Concept,2,1624,to work harder because your money continues blowing,2,Neutral,Unclear,Unknown Risk,Normal,0.98
+Financial Lesson,2,1624,to work harder because your money continues blowing,5,Neutral,Unclear,Unknown Risk,Normal,2.44
+Assets vs Liabilities,2,1625,"out of the expense column, instead of adding to the asset",3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Money Concept,2,1626,young couple would put more money into their asset column,2,Positive,Unclear,Unknown Risk,Normal,1.44
+Assets vs Liabilities,2,1626,young couple would put more money into their asset column,3,Positive,Unclear,Unknown Risk,Normal,2.17
+Investment Advice,2,1632,that is too expensive in lieu of starting an investment portfolio impacts,3,Negative,Unclear,Medium Risk,Normal,2.5
+Assets vs Liabilities,2,1634,"Loss of time, during which other assets could have grown",3,Negative,Unclear,Unknown Risk,Normal,1.88
+Money Concept,2,1639,"Because they have no money to invest, they",2,Neutral,Actionable Advice,Medium Risk,Normal,0.89
+Investment Advice,2,1639,"Because they have no money to invest, they",3,Neutral,Actionable Advice,Medium Risk,Normal,1.33
+Financial Lesson,2,1639,"Because they have no money to invest, they",5,Neutral,Actionable Advice,Medium Risk,Normal,2.22
+Investment Advice,2,1640,Most never become what the investment world calls a,3,Positive,Unclear,Medium Risk,Potentially Misleading,2.25
+Assets vs Liabilities,2,1646,should understand the difference between an asset and a liability.,3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,2,1646,should understand the difference between an asset and a liability.,5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Assets vs Liabilities,2,1647,"When I want a bigger house, I first buy assets that will generate the",3,Positive,Actionable Advice,Unknown Risk,Normal,2.62
+Money Concept,2,1651,"income, never allowing him enough left over to invest in assets.",2,Neutral,Actionable Advice,Medium Risk,Normal,1.22
+Assets vs Liabilities,2,1651,"income, never allowing him enough left over to invest in assets.",3,Neutral,Actionable Advice,Medium Risk,Normal,1.83
+Investment Advice,2,1651,"income, never allowing him enough left over to invest in assets.",3,Neutral,Actionable Advice,Medium Risk,Normal,1.83
+Assets vs Liabilities,2,1652,"result, his liabilities are larger than his assets.",3,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,2,1653,The following diagram on the left shows my poor dads income,2,Negative,Unclear,Unknown Risk,Normal,1.39
+Money Concept,2,1655,It shows that his income and,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Assets vs Liabilities,2,1656,expenses are equal while his liabilities are larger than his assets.,3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Assets vs Liabilities,2,1658,results of a life dedicated to investing and minimizing liabilities.,3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,2,1660,The asset column generates more than enough income to,2,Positive,Unclear,Unknown Risk,Normal,1.25
+Assets vs Liabilities,2,1660,The asset column generates more than enough income to,3,Positive,Unclear,Unknown Risk,Normal,1.88
+Assets vs Liabilities,2,1661,"cover expenses, with the balance reinvested into the asset column.",3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,2,1662,"asset column continues to grow and, therefore, the income it produces",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Assets vs Liabilities,2,1662,"asset column continues to grow and, therefore, the income it produces",3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Financial Lesson,2,1662,"asset column continues to grow and, therefore, the income it produces",5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Money Concept,2,1665,Their primary income is through their salary.,2,Positive,Unclear,Unknown Risk,Normal,1.09
+Money Concept,2,1667,"salary increase hence, the phrase the Rat Race.",2,Neutral,Actionable Advice,Unknown Risk,Normal,0.89
+Assets vs Liabilities,2,1668,"as their primary asset, instead of investing in incomeproducing assets.",3,Positive,Unclear,Unknown Risk,Normal,2.33
+Investment Advice,2,1669,"This pattern of treating your home as an investment, and the",3,Neutral,Unclear,Medium Risk,Normal,1.83
+Financial Lesson,2,1679,"Today, mutual funds are popular because they supposedly",5,Positive,Unclear,Unknown Risk,Normal,3.56
+Money Concept,2,1685,their money is safer because it is diversified.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,2,1685,their money is safer because it is diversified.,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Financial Lesson,2,1689,to play it safe is because their financial positions are tenuous at best.,5,Positive,Unclear,Unknown Risk,Normal,5.42
+Assets vs Liabilities,2,1690,"Instead, they are loaded with liabilities",3,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,2,1691,and have no real assets that generate income.,2,Neutral,Unclear,Unknown Risk,Normal,0.98
+Assets vs Liabilities,2,1691,and have no real assets that generate income.,3,Neutral,Unclear,Unknown Risk,Normal,1.47
+Financial Lesson,2,1693,these people cant take advantage of them because they are working so,5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Assets vs Liabilities,2,1696,is to know the difference between an asset and a liability.,3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Assets vs Liabilities,2,1699,"Keep doing that, and your asset column will grow.",3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Money Concept,2,1700,Keep liabilities and expenses down so more money is available to,2,Positive,Unclear,Unknown Risk,Normal,1.53
+Assets vs Liabilities,2,1700,Keep liabilities and expenses down so more money is available to,3,Positive,Unclear,Unknown Risk,Normal,2.29
+Assets vs Liabilities,2,1701,continue pouring into the asset column.,3,Neutral,Unclear,Unknown Risk,Normal,1.0
+Assets vs Liabilities,2,1702,Soon the asset base will be,3,Negative,Unclear,Unknown Risk,Normal,1.8
+Assets vs Liabilities,2,1722,businessfocusing your efforts on acquiring assets instead of a bigger,3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Assets vs Liabilities,2,1724,job and rely on their wages to fund their acquisition of assets.,3,Neutral,Unclear,Unknown Risk,Normal,2.0
+Assets vs Liabilities,2,1725,"As their assets grow, how do they measure the extent of their",3,Neutral,Unclear,Unknown Risk,Normal,2.0
+Assets vs Liabilities,2,1727,"As well as having my own definitions for assets and liabilities,",3,Positive,Unclear,Unknown Risk,Normal,2.93
+Wealth Creation,2,1728,I also have my own definition for wealth.,4,Positive,Unclear,Unknown Risk,Normal,2.84
+Financial Lesson,2,1730,Years ago he got architects buzzing because,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Wealth Creation,2,1732,"the application, Fuller also said something about wealth.",4,Neutral,Unclear,Unknown Risk,Normal,1.78
+Wealth Creation,2,1734,Wealth is a persons ability to survive so many number of days,4,Positive,Unclear,Unknown Risk,Normal,4.0
+Assets vs Liabilities,2,1736,"Unlike net worththe difference between your assets and liabilities,",3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Assets vs Liabilities,2,1741,"Although net worth often includes noncashproducing assets, like",3,Positive,Unclear,Unknown Risk,Normal,1.53
+Wealth Creation,2,1742,"stuff you bought that now sits in your garage, wealth measures how",4,Neutral,Unclear,Unknown Risk,Normal,2.67
+Money Concept,2,1743,"much money your money is making and, therefore, your financial",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Financial Lesson,2,1743,"much money your money is making and, therefore, your financial",5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Assets vs Liabilities,2,1744,Wealth is the measure of the cash flow from the asset column,3,Neutral,Unclear,Unknown Risk,Normal,2.0
+Wealth Creation,2,1744,Wealth is the measure of the cash flow from the asset column,4,Neutral,Unclear,Unknown Risk,Normal,2.67
+Assets vs Liabilities,2,1745,Lets say I have cash flow from my asset,3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Assets vs Liabilities,2,1750,"When I achieve 2,000 a month cash flow from my assets, then",3,Neutral,Unclear,Unknown Risk,Normal,2.0
+Assets vs Liabilities,2,1752,generated from assets each month that fully cover my monthly,3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,2,1753,"If I want to increase my expenses, I first must increase my",5,Positive,Actionable Advice,Unknown Risk,Normal,4.17
+Wealth Creation,2,1754,cash flow to maintain this level of wealth.,4,Neutral,Unclear,Unknown Risk,Normal,1.78
+Assets vs Liabilities,2,1757,"and been successful in, building an asset column that has made me",3,Positive,Unclear,Unknown Risk,Normal,3.5
+Assets vs Liabilities,2,1759,cover my monthly expenses with the cash flow from my assets.,3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Assets vs Liabilities,2,1761,assets reinvested into the asset column.,3,Neutral,Unclear,Unknown Risk,Normal,1.0
+Assets vs Liabilities,2,1762,"into my asset column, the more my asset column grows.",3,Positive,Unclear,Unknown Risk,Normal,2.5
+Assets vs Liabilities,2,1763,"my assets grow, the more my cash flow grows.",3,Positive,Unclear,Unknown Risk,Normal,2.25
+Assets vs Liabilities,2,1765,"expenses less than the cash flow from these assets, I grow richer with",3,Negative,Unclear,Unknown Risk,Normal,2.53
+Money Concept,2,1766,more and more income from sources other than my physical labor.,2,Positive,Unclear,Unknown Risk,Normal,1.49
+Assets vs Liabilities,2,1768,The middle class buy liabilities they think are assets.,3,Neutral,Actionable Advice,Unknown Risk,Normal,1.5
+Assets vs Liabilities,3,1771,The rich focus on their asset columns while,3,Positive,Actionable Advice,Unknown Risk,Normal,1.83
+Financial Lesson,3,1771,The rich focus on their asset columns while,5,Positive,Actionable Advice,Unknown Risk,Normal,3.06
+Money Concept,3,1772,everyone else focuses on their income statements.,2,Neutral,Unclear,Unknown Risk,Potentially Misleading,0.78
+Money Concept,3,1810,"will revolve around their wages or, as described earlier, their income",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,3,1813,skills allow them to enter the workforce and work for money.,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Assets vs Liabilities,3,1827,"Your business revolves around your asset column, not your",3,Neutral,Unclear,Medium Risk,Normal,1.5
+Assets vs Liabilities,3,1829,"the difference between an asset and a liability, and to buy assets.",3,Neutral,Actionable Advice,Unknown Risk,Normal,2.0
+Assets vs Liabilities,3,1830,"The rich focus on their asset columns, while everyone else focuses on",3,Positive,Actionable Advice,Unknown Risk,Normal,2.75
+Financial Lesson,3,1830,"The rich focus on their asset columns, while everyone else focuses on",5,Positive,Actionable Advice,Unknown Risk,Normal,4.58
+Money Concept,3,1835,focus on the income column and will only help a person become more,2,Positive,Actionable Advice,Unknown Risk,Normal,1.81
+Financial Lesson,3,1835,focus on the income column and will only help a person become more,5,Positive,Actionable Advice,Unknown Risk,Normal,4.51
+Money Concept,3,1836,financially secure if the additional money is used to purchase incomegenerating assets.,2,Positive,Unclear,Unknown Risk,Normal,1.87
+Assets vs Liabilities,3,1836,financially secure if the additional money is used to purchase incomegenerating assets.,3,Positive,Unclear,Unknown Risk,Normal,2.8
+Financial Lesson,3,1840,They have to cling to their,5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Assets vs Liabilities,3,1842,"workers found out their largest socalled asset, their home, was eating",3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Money Concept,3,1843,Their asset was costing them money every month.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Assets vs Liabilities,3,1843,Their asset was costing them money every month.,3,Neutral,Unclear,Unknown Risk,Normal,1.33
+Assets vs Liabilities,3,1844,"car, another asset, was eating them alive.",3,Neutral,Unclear,Unknown Risk,Normal,1.28
+Assets vs Liabilities,3,1848,assets could not help them survive in a time of financial crisis.,3,Neutral,Unclear,Unknown Risk,Normal,2.0
+Financial Lesson,3,1851,section because of what accepted banking and accounting practices,5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Assets vs Liabilities,3,1852,allow a person to count as assets.,3,Neutral,Unclear,Unknown Risk,Normal,1.17
+Assets vs Liabilities,3,1856,personal effects to boost the number in the asset column.,3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Investment Advice,3,1857,But I was turned down because I had too much investment real,3,Neutral,Unclear,Medium Risk,Normal,2.16
+Financial Lesson,3,1857,But I was turned down because I had too much investment real,5,Neutral,Unclear,Medium Risk,Normal,3.6
+Money Concept,3,1858,The loan committee didnt like that I made so much money,2,Positive,Unclear,High Risk,Normal,1.47
+Financial Lesson,3,1864,"reasons net worth is not accurate is simply because, the moment you",5,Neutral,Unclear,Unknown Risk,Normal,3.42
+Assets vs Liabilities,3,1865,"begin selling your assets, you are taxed for any gains.",3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,3,1867,when they run short of income.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Assets vs Liabilities,3,1868,"To raise cash, they sell their assets.",3,Neutral,Unclear,Unknown Risk,Normal,1.17
+Assets vs Liabilities,3,1869,But their personal assets can generally be sold for only a fraction of,3,Neutral,Unclear,Unknown Risk,Normal,2.2
+Assets vs Liabilities,3,1871,"a gain on the sale of the assets, they are taxed on the gain.",3,Neutral,Unclear,Unknown Risk,Normal,2.33
+Assets vs Liabilities,3,1874,"start buying real assets, not liabilities or personal effects that have no",3,Neutral,Actionable Advice,Unknown Risk,Normal,2.2
+Assets vs Liabilities,3,1878,not a true asset even if your banker lets you list it as one.,3,Negative,Unclear,Unknown Risk,Normal,2.74
+Assets vs Liabilities,3,1880,"Keep expenses low, reduce liabilities, and diligently build a base of",3,Negative,Actionable Advice,Unknown Risk,Normal,2.57
+Wealth Creation,3,1880,"Keep expenses low, reduce liabilities, and diligently build a base of",4,Negative,Actionable Advice,Unknown Risk,Normal,3.42
+Assets vs Liabilities,3,1882,for parents to teach them the difference between an asset and a liability.,3,Neutral,Unclear,Unknown Risk,Normal,2.17
+Assets vs Liabilities,3,1883,"Get them to start building a solid asset column before they leave home,",3,Neutral,Actionable Advice,Unknown Risk,Normal,2.17
+Money Concept,3,1890,begin to scramble to put some money away.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Assets vs Liabilities,3,1892,So what kind of assets am I suggesting that you or your children,3,Positive,Unclear,Unknown Risk,Normal,3.47
+Assets vs Liabilities,3,1893,"In my world, real assets fall into the following categories",3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Money Concept,3,1897,"Anything else that has value, produces income or appreciates,",2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Assets vs Liabilities,3,1899,But my rich dad encouraged me to begin acquiring assets that I loved.,3,Positive,Unclear,Unknown Risk,Normal,3.33
+Financial Lesson,3,1901,because I love buildings and land.,5,Positive,Unclear,Unknown Risk,Normal,2.5
+Financial Lesson,3,1907,"I also love stocks of small companies, especially startups, because",5,Neutral,Unclear,Unknown Risk,Normal,3.01
+Investment Advice,3,1918,"Start minding your own investment is, understand it, and know",3,Positive,Actionable Advice,Medium Risk,Normal,2.67
+Investment Advice,3,1919,"daytime job, but start investment strategy is to be out of the",3,Neutral,Actionable Advice,Medium Risk,Normal,2.0
+Financial Lesson,3,1922,"and, therefore, delay paying taxes on the gain.",5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Assets vs Liabilities,3,1927,I was active in my asset column trading real,3,Neutral,Unclear,Unknown Risk,Normal,1.55
+Wealth Creation,3,1942,"When I say mind your own business, I mean to build and keep",4,Positive,Actionable Advice,Medium Risk,Normal,3.3
+Assets vs Liabilities,3,1944,"Think of it this way Once a dollar goes into your asset column, it",3,Neutral,Vague / Motivational Advice,Unknown Risk,Normal,2.33
+Money Concept,3,1945,The best thing about money is that it works,2,Positive,Unclear,Unknown Risk,Normal,2.0
+Assets vs Liabilities,3,1948,"great hardworking employee, but keep building that asset column.",3,Positive,Unclear,Unknown Risk,Normal,2.7
+Financial Lesson,3,1953,"jewelry, or boats because they want to look rich.",5,Positive,Unclear,Unknown Risk,Normal,3.44
+Assets vs Liabilities,3,1955,"people, the longterm rich, build their asset column first.",3,Positive,Actionable Advice,Unknown Risk,Normal,1.97
+Wealth Creation,3,1955,"people, the longterm rich, build their asset column first.",4,Positive,Actionable Advice,Unknown Risk,Normal,2.62
+Money Concept,3,1956,income generated from the asset column buys their luxuries.,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Assets vs Liabilities,3,1956,income generated from the asset column buys their luxuries.,3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Money Concept,3,1959,"For example, when my wife Kim and I had extra money",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Financial Lesson,3,1961,It didnt take any extra work or risk on her part because,5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Financial Lesson,3,1963,"She did, however, have to wait",5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Investment Advice,3,1964,four years while the real estate investment portfolio grew and began,3,Positive,Unclear,Medium Risk,Normal,2.2
+Financial Lesson,3,1966,"the Mercedes, was a true reward because she proved she knew how to",5,Positive,Unclear,Unknown Risk,Normal,4.88
+Financial Lesson,3,1972,resent that luxury because the debt becomes a financial burden.,5,Neutral,Unclear,High Risk,Normal,2.78
+Financial Lesson,4,1986,should pay more in taxes and give it to the poor.,5,Neutral,Unclear,Unknown Risk,Normal,3.21
+Financial Lesson,4,1989,The reason the middle class is so heavily taxed is because of the,5,Neutral,Unclear,Unknown Risk,Normal,3.97
+Financial Lesson,4,1992,"Again, to understand fully how things happen, we need to look",5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Money Concept,4,2003,"In 1874, England made income tax a permanent levy on its citizens.",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,4,2004,"In 1913, an income tax became permanent in the United States with",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,4,2009,the United States to sell the idea of a regular income tax.,2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,4,2020,"Once government got a taste of money, its appetite grew, said rich",2,Positive,Unclear,Unknown Risk,Normal,1.83
+Money Concept,4,2023,He gets paid to spend money and hire people.,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,4,2027,"people I hire and the less money I spend, the more I am respected by my",2,Positive,Unclear,Unknown Risk,Normal,2.07
+Financial Lesson,4,2030,My educated dad sincerely believed that government should help,5,Positive,Unclear,Unknown Risk,Normal,3.75
+Financial Lesson,4,2040,My rich dad did not see rich were greedy crooks who should be,5,Positive,Unclear,Unknown Risk,Normal,4.97
+Financial Lesson,4,2047,"As I said, the passage of taxes was only possible because the",5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Money Concept,4,2051,appetite for money was so great that taxes soon needed to be levied on,2,Positive,Unclear,Unknown Risk,Normal,2.8
+Financial Lesson,4,2053,"However, the rich saw an opportunity because they dont play by",5,Positive,Unclear,Unknown Risk,Normal,4.2
+Assets vs Liabilities,4,2056,as a vehicle to limit their risk to the assets of each voyage.,3,Neutral,Unclear,Unknown Risk,Normal,2.17
+Money Concept,4,2057,their money into a corporation to finance the voyage.,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,4,2060,be limited only to the money they invested for that particular voyage.,2,Neutral,Unclear,Unknown Risk,Normal,1.38
+Money Concept,4,2062,outside your personal income statement and balance sheet.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,4,2071,The rich outsmarted the intellectuals solely because they understood,5,Positive,Unclear,Unknown Risk,Normal,3.44
+Money Concept,4,2072,"the power of money, a subject not taught in schools.",2,Negative,Unclear,Unknown Risk,Normal,1.3
+Money Concept,4,2075,Money was handed out to government,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,4,2078,"The government received a large pool of money,",2,Positive,Unclear,Unknown Risk,Normal,1.08
+Money Concept,4,2079,but the problem was the fiscal management of that money.,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,4,2080,government ideal is to avoid having excess money.,2,Positive,Unclear,Unknown Risk,Normal,1.69
+Money Concept,4,2083,"other hand, are rewarded for having excess money and are applauded for",2,Negative,Unclear,Unknown Risk,Normal,1.5
+Money Concept,4,2085,"the demand for money increased, and the taxtherich idea was adjusted",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Wealth Creation,4,2096,wealth of the rich was once again protected.,4,Positive,Unclear,Unknown Risk,Normal,2.44
+Money Concept,4,2115,"They have the money, power, and intent to change",2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Financial Lesson,4,2122,who find them because they are minding their own business.,5,Positive,Unclear,Medium Risk,Normal,4.44
+Investment Advice,4,2126,Real estate is one investment vehicle that has a great,3,Positive,Unclear,Medium Risk,Normal,2.5
+Wealth Creation,4,2129,of these legal tax savings are missing a great opportunity to build their,4,Positive,Actionable Advice,Unknown Risk,Normal,3.66
+Financial Lesson,4,2133,"of people who pay more taxes, or take fewer deductions, simply because",5,Positive,Unclear,Unknown Risk,Normal,4.17
+Money Concept,4,2147,And with money comes great power,2,Positive,Unclear,Unknown Risk,Normal,1.2
+Money Concept,4,2148,"If you work for money, that requires the right knowledge to",2,Positive,Unclear,Unknown Risk,Normal,1.57
+Money Concept,4,2151,"If money works for you, around.",2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,4,2155,"The first lesson of having money work for you, as",2,Positive,Unclear,Unknown Risk,Normal,1.39
+Money Concept,4,2156,"opposed to you working for money, is all about power.",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,4,2157,"money, you give the power to your employer.",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,4,2159,Once we had this knowledge of the power of money working,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Financial Lesson,4,2166,He knew the law because he was a lawabiding citizen and,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Financial Lesson,4,2167,because it was expensive to not know the law.,5,Negative,Unclear,Unknown Risk,Normal,3.75
+Money Concept,4,2193,"I was making a lot of money, but every time I",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Assets vs Liabilities,4,2200,"a few assets in my asset column, but now I was determined to focus",3,Negative,Unclear,Unknown Risk,Normal,2.8
+Assets vs Liabilities,4,2207,business and developing assets made me a better employee because,3,Positive,Unclear,Medium Risk,Normal,2.5
+Financial Lesson,4,2207,business and developing assets made me a better employee because,5,Positive,Unclear,Medium Risk,Normal,4.17
+Money Concept,4,2209,as much money as possible so I could invest in real estate.,2,Positive,Actionable Advice,Medium Risk,Normal,1.51
+Investment Advice,4,2209,as much money as possible so I could invest in real estate.,3,Positive,Actionable Advice,Medium Risk,Normal,2.27
+Money Concept,4,2212,"The more I sold, the more money I made",2,Positive,Unclear,Unknown Risk,Normal,1.5
+Investment Advice,4,2215,even harder so I could invest more.,3,Positive,Actionable Advice,Medium Risk,Normal,1.4
+Assets vs Liabilities,4,2221,I was making in my asset column in my own corporation was,3,Positive,Unclear,Unknown Risk,Normal,3.2
+Money Concept,4,2222,"money working for me, not me pounding on doors selling copiers.",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Assets vs Liabilities,4,2226,I was investing my commissions in assets.,3,Neutral,Unclear,Unknown Risk,Normal,1.17
+Money Concept,4,2227,My money was working hard to make more money.,2,Positive,Unclear,Unknown Risk,Normal,1.1
+Assets vs Liabilities,4,2228,"in my asset column was a great employee, working hard to make",3,Positive,Unclear,Unknown Risk,Normal,2.51
+Financial Lesson,4,2234,It was made possible because of the strong financial knowledge I,5,Positive,Unclear,Unknown Risk,Normal,3.5
+Wealth Creation,4,2241,This is a vital skill if you want to build an empire.,4,Neutral,Actionable Advice,Unknown Risk,Normal,2.93
+Money Concept,4,2242,"money you are responsible for, the more accuracy is required,",2,Positive,Unclear,Unknown Risk,Normal,1.5
+Money Concept,4,2247,Investing is the science of money making money.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,4,2250,"You need to know the technical aspects of the market, which are",5,Neutral,Unclear,Medium Risk,Normal,3.33
+Investment Advice,4,2252,Does an investment make sense or does,3,Neutral,Unclear,Medium Risk,Normal,1.17
+Money Concept,4,2268,investments that are producing good cashflow.,2,Positive,Unclear,Unknown Risk,Normal,1.13
+Wealth Creation,4,2273,The rich hide much of their wealth using,4,Positive,Unclear,Unknown Risk,Normal,2.29
+Assets vs Liabilities,4,2283,"But I will say that if you own any kind of legitimate assets,",3,Positive,Unclear,Unknown Risk,Normal,3.47
+Wealth Creation,4,2292,"wealth, it is the combination of these skills that will greatly amplify",4,Positive,Unclear,Unknown Risk,Normal,4.8
+Financial Lesson,5,2300,pains because the demand for his new invention was so strong.,5,Positive,Unclear,Unknown Risk,Normal,3.93
+Money Concept,5,2346,"money, they would rather play it safe.",2,Positive,Unclear,Unknown Risk,Normal,1.17
+Financial Lesson,5,2348,Why should I bother developing my,5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,5,2349,Why should I become financially literate?,5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,5,2365,exciting era it must have been.,5,Positive,Unclear,Unknown Risk,Normal,2.17
+Wealth Creation,5,2372,Land was wealth 300 years ago.,4,Neutral,Unclear,Unknown Risk,Normal,1.33
+Wealth Creation,5,2374,"Later, wealth was in factories and production,",4,Neutral,Unclear,Unknown Risk,Normal,1.56
+Financial Lesson,5,2381,simply because they cling to old ideas.,5,Neutral,Unclear,Unknown Risk,Normal,2.04
+Assets vs Liabilities,5,2387,Old ideas are their biggest liability.,3,Neutral,Unclear,Unknown Risk,Normal,1.1
+Assets vs Liabilities,5,2388,It is a liability simply because they,3,Neutral,Unclear,Unknown Risk,Normal,1.17
+Financial Lesson,5,2388,It is a liability simply because they,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Investment Advice,5,2390,One afternoon I was teaching how to invest using a board game,3,Negative,Actionable Advice,Medium Risk,Normal,2.8
+Money Concept,5,2391,"I had invented, CASHFLOW, as a teaching tool.",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,5,2396,The game was designed to help people learn how money works.,2,Negative,Unclear,Unknown Risk,Normal,1.71
+Money Concept,5,2397,"In playing the game, they learn about the interaction of the income",2,Negative,Unclear,Unknown Risk,Normal,1.87
+Money Concept,5,2398,You can play CASHFLOW They learn how cash flows between,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Wealth Creation,5,2399,the two and how the road to wealth,4,Neutral,Unclear,Unknown Risk,Normal,1.78
+Assets vs Liabilities,5,2401,monthly cash flow from the asset,3,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,5,2409,"income statement and balance sheet, she got frustrated because she",2,Negative,Unclear,Unknown Risk,Normal,1.89
+Financial Lesson,5,2409,"income statement and balance sheet, she got frustrated because she",5,Negative,Unclear,Unknown Risk,Normal,4.72
+Money Concept,5,2411,"continued explaining the relationship between the income statement,",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,5,2427,as reflecting back to them what they know and what they need to learn.,5,Neutral,Unclear,Unknown Risk,Normal,3.89
+Financial Lesson,5,2435,"divorce, both because he had run off",5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Financial Lesson,5,2436,"with a younger woman and because,",5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,5,2441,She realized that her anger at doing the numbersthe income,2,Negative,Unclear,Unknown Risk,Normal,1.89
+Money Concept,5,2446,"years of their marriage, he had hidden money from her.",2,Negative,Unclear,Unknown Risk,Normal,1.3
+Money Concept,5,2447,"at herself for not being more aware of where the money was going, as",2,Positive,Unclear,Unknown Risk,Normal,2.14
+Financial Lesson,5,2451,"not long ago, I complained to my wife that the cleaners must have",5,Negative,Unclear,Unknown Risk,Normal,4.11
+Money Concept,5,2454,The CASHFLOW game was designed to give every player personal,2,Negative,Unclear,Unknown Risk,Normal,1.33
+Wealth Creation,5,2459,the purpose of the game to teach players to think and create new and,4,Negative,Actionable Advice,Unknown Risk,Normal,3.52
+Money Concept,5,2466,"Play CASHFLOW Classic gain lots of money in the game, but",2,Negative,Unclear,Unknown Risk,Normal,1.36
+Money Concept,5,2472,have a lot of money and do not,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,5,2482,I have watched people playing CASHFLOW complain that the right,2,Positive,Unclear,Unknown Risk,Normal,1.43
+Money Concept,5,2488,gotten out of the Rat Race if they had had more money.,2,Positive,Unclear,Unknown Risk,Normal,2.0
+Money Concept,5,2490,"deals, but they have no money.",2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,5,2493,"money, the time is right, they have the card, but they cant see the",2,Positive,Unclear,Unknown Risk,Normal,2.0
+Money Concept,5,2503,"and you have no money and the bank wont talk to you, what else can",2,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,5,2511,Because you want to be the kind of person who creates your own luck.,5,Positive,Unclear,Unknown Risk,Normal,6.22
+Money Concept,5,2513,"luck is created, just as money is.",2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,5,2515,"create money instead of working hard, then your financial intelligence",2,Negative,Actionable Advice,Unknown Risk,Normal,1.27
+Wealth Creation,5,2515,"create money instead of working hard, then your financial intelligence",4,Negative,Actionable Advice,Unknown Risk,Normal,2.55
+Money Concept,5,2521,came to the secret of money on that first day we got together and began,2,Neutral,Unclear,Unknown Risk,Normal,1.79
+Money Concept,5,2522,making money out of plaster of paris.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,5,2524,"think money is, the harder you will work for it.",2,Neutral,Vague / Motivational Advice,Unknown Risk,Normal,1.22
+Money Concept,5,2526,"that money is not real, you will grow richer faster.",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,5,2528,What is money if it is not real?,2,Neutral,Unclear,Unknown Risk,Normal,0.98
+Assets vs Liabilities,5,2530,The single most powerful asset we all have is our mind.,3,Positive,Unclear,Unknown Risk,Normal,2.28
+Wealth Creation,5,2531,"trained well, it can create enormous wealth seemingly instantaneously.",4,Neutral,Actionable Advice,Unknown Risk,Normal,2.0
+Wealth Creation,5,2532,An untrained mind can also create extreme poverty that can crush a,4,Negative,Actionable Advice,Unknown Risk,Normal,3.0
+Money Concept,5,2533,"In the Information Age, money is increasing exponentially.",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Assets vs Liabilities,5,2536,"powerful asset we all for a living, they see it done all the",3,Positive,Unclear,Unknown Risk,Normal,2.82
+Money Concept,5,2537,"by nothing, I mean no money was",2,Negative,Unclear,Unknown Risk,Normal,1.02
+Money Concept,5,2544,I do it because I want to make money fast.,2,Positive,Unclear,Unknown Risk,Normal,1.33
+Financial Lesson,5,2544,I do it because I want to make money fast.,5,Positive,Unclear,Unknown Risk,Normal,3.33
+Financial Lesson,5,2545,"Not because I need to, but",5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,5,2547,financial IQ because I want to participate in the fastest game and,5,Negative,Unclear,Unknown Risk,Normal,4.0
+Investment Advice,5,2552,"That is why I invest in my financial intelligence, developing the most",3,Positive,Actionable Advice,Medium Risk,Normal,2.5
+Money Concept,5,2555,I will give you a simple example of creating money.,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,5,2558,His advice was to save money.,2,Neutral,Actionable Advice,Low Risk,Normal,0.67
+Money Concept,5,2560,"Well, putting money away every month is a sound idea.",2,Positive,Unclear,Unknown Risk,Normal,1.56
+Money Concept,5,2564,opportunities for much more significant growth of their money.,2,Positive,Unclear,Unknown Risk,Normal,1.44
+Money Concept,5,2567,A chunk of my money was,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Financial Lesson,5,2569,"Because people were giving properties away, I was buying.",5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Money Concept,5,2579,"advertising a 75,000 house for only 60,000 and no money down.",2,Neutral,Unclear,Unknown Risk,Normal,1.32
+Money Concept,5,2588,"The 40,000 was created from money in my asset column",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Assets vs Liabilities,5,2588,"The 40,000 was created from money in my asset column",3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,5,2592,an example of money being invented.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,5,2596,While the bulk of our money was,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Wealth Creation,5,2597,"in larger properties and the stock market, we were able to create more",4,Positive,Actionable Advice,Medium Risk,Normal,3.85
+Assets vs Liabilities,5,2598,"than 190,000 in assets notes at 10 percent interest in those six buy,",3,Neutral,Actionable Advice,Unknown Risk,Normal,2.17
+Money Concept,5,2599,"a year income, much of it sheltered through our private corporation.",2,Neutral,Unclear,Unknown Risk,Normal,1.34
+Money Concept,5,2602,"government gets a chance to tax that income, its been spent on legally",2,Neutral,Unclear,Unknown Risk,Normal,1.52
+Money Concept,5,2603,"This was a simple example of how money is invented, created, and",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,5,2605,bank pay you 10 percent interest on your money?,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,5,2609,"30 years is a little over 500,000 in income.",2,Negative,Unclear,Unknown Risk,Normal,1.19
+Money Concept,5,2616,I have no money in the transaction.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Investment Advice,5,2617,My return on investment ROI is,3,Neutral,Unclear,Medium Risk,Normal,1.0
+Money Concept,5,2618,Its an example of no money making a lot of money.,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,5,2621,be if I got paid money to make money?,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,5,2623,"saving 100 a month, which actually starts out as 150 because its aftertax income for 40 years earning low interest.",2,Neutral,Unclear,Unknown Risk,Normal,2.22
+Financial Lesson,5,2623,"saving 100 a month, which actually starts out as 150 because its aftertax income for 40 years earning low interest.",5,Neutral,Unclear,Unknown Risk,Normal,5.56
+Assets vs Liabilities,5,2628,"asset, my time, to go out looking for them.",3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Assets vs Liabilities,5,2630,to move on and look for other opportunities to put in the asset column.,3,Negative,Unclear,Unknown Risk,Normal,2.62
+Financial Lesson,5,2634,I have no roofs to fix or toilets to unplug because the,5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Financial Lesson,5,2635,"And that is wonderful because there are late fees, or they move out and",5,Positive,Unclear,Unknown Risk,Normal,5.25
+Money Concept,5,2638,"create hundreds of thousands of dollars, with little money and low risk.",2,Neutral,Actionable Advice,Unknown Risk,Normal,1.46
+Wealth Creation,5,2638,"create hundreds of thousands of dollars, with little money and low risk.",4,Neutral,Actionable Advice,Unknown Risk,Normal,2.92
+Money Concept,5,2639,It is an example of money being only an agreement.,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Assets vs Liabilities,5,2643,"in the asset column, and no taxes were paid.",3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Assets vs Liabilities,5,2647,Harness the power of your brain and the asset column.,3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Assets vs Liabilities,5,2650,Time is one of your greatest assets.,3,Positive,Unclear,Unknown Risk,Normal,2.33
+Investment Advice,5,2654,I know the above investment strategy is a small one.,3,Negative,Unclear,Medium Risk,Normal,1.88
+Wealth Creation,5,2660,This is a vital skill if you want to build,4,Neutral,Actionable Advice,Unknown Risk,Normal,2.44
+Wealth Creation,5,2669,"that is needed to be successful in the pursuit of wealth, whether it be",4,Positive,Unclear,Unknown Risk,Normal,5.44
+Assets vs Liabilities,5,2677,the asset column and will probably begin selling.,3,Neutral,Unclear,Unknown Risk,Normal,1.33
+Financial Lesson,5,2679,I need to call my accountant to be prepared for,5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Financial Lesson,5,2689,it because I know there are changes coming.,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Financial Lesson,5,2691,"I want to continually develop my financial intelligence because,",5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Financial Lesson,5,2696,I hesitate using many more examples of personal investments because,5,Positive,Unclear,Unknown Risk,Normal,3.7
+Financial Lesson,5,2700,examples because I want you to know that it is easy.,5,Positive,Unclear,Unknown Risk,Normal,4.38
+Investment Advice,5,2708,"understand the investment, I dont do it.",3,Neutral,Unclear,Medium Risk,Normal,1.17
+Financial Lesson,5,2709,sense are all you need to do well financially.,5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Wealth Creation,5,2713,To show that anyone can achieve great wealth.,4,Positive,Unclear,Unknown Risk,Normal,3.2
+Money Concept,5,2741,"California investors, flush with money from their still",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,5,2746,"exchange, and I went shopping for a place to put my money.",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Investment Advice,5,2765,"statements, investment strategies, a sense of the market, and the laws.",3,Neutral,Unclear,Medium Risk,Normal,1.83
+Financial Lesson,5,2766,"If people are not versed in these subjects, then obviously they must",5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Money Concept,5,2783,more money I make simply because I gain experience and wisdom as,2,Positive,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,5,2783,more money I make simply because I gain experience and wisdom as,5,Positive,Unclear,Unknown Risk,Normal,4.17
+Assets vs Liabilities,5,2786,My overall philosophy is to plant seeds inside my asset column,3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Investment Advice,5,2789,"It is our own REIT, or real estate investment trust.",3,Positive,Unclear,Medium Risk,Normal,2.33
+Money Concept,5,2796,specifically with investors like us who have extra money each month,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,5,2806,if youre just throwing money into a deal and praying.,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Investment Advice,5,2811,primary reason I constantly encourage people to invest more in their,3,Positive,Actionable Advice,Medium Risk,Normal,2.38
+Money Concept,5,2823,"individual, a passive income of more",2,Positive,Unclear,Unknown Risk,Normal,0.83
+Money Concept,5,2828,coming in as additional income is,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Financial Lesson,5,2832,I love real estate because its stable,5,Positive,Unclear,Unknown Risk,Normal,2.62
+Financial Lesson,5,2848,Most people never get wealthy simply because they,5,Positive,Unclear,Unknown Risk,Potentially Misleading,2.96
+Assets vs Liabilities,5,2855,"build your asset column, I think youll",3,Neutral,Actionable Advice,Unknown Risk,Normal,1.17
+Wealth Creation,5,2855,"build your asset column, I think youll",4,Neutral,Actionable Advice,Unknown Risk,Normal,1.56
+Financial Lesson,5,2857,people never win because theyre more,5,Neutral,Unclear,Unknown Risk,Potentially Misleading,1.75
+Financial Lesson,5,2866,people are not rich is because they are terrified of losing.,5,Negative,Unclear,Unknown Risk,Normal,3.63
+Money Concept,5,2869,I look at money much like my game of tennis.,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Financial Lesson,5,2891,"put the pieces together, because that is where the huge wins reside, and",5,Positive,Unclear,Unknown Risk,Normal,4.88
+Financial Lesson,5,2893,"If you want to be the second type of investor, you need to develop",5,Neutral,Unclear,Unknown Risk,Normal,3.89
+Money Concept,5,2903,"Its not a lot of money, but it sure beats",2,Positive,Unclear,Unknown Risk,Normal,1.67
+Money Concept,5,2908,"of raising money, more than the houses themselves, that",2,Positive,Unclear,Unknown Risk,Normal,1.5
+Money Concept,5,2910,"money, or I dont have the money to buy it.",2,Neutral,Actionable Advice,Unknown Risk,Normal,1.11
+Financial Lesson,5,2911,"be a typetwo investor, you need to learn how to do that which",5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Money Concept,5,2913,lack of money stop them from making a deal.,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,5,2920,to raise the rest of the money.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Wealth Creation,5,2930,It is what you know that is your greatest wealth.,4,Positive,Unclear,Unknown Risk,Normal,4.44
+Financial Lesson,6,2954,Are you saying I should go to school to learn to sell?,5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Financial Lesson,6,2960,I would not have to be a sales person.,5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Financial Lesson,6,2961,So tell me why I should study sales?,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Wealth Creation,6,2988,are one skill away from great wealth.,4,Positive,Unclear,Unknown Risk,Normal,2.8
+Money Concept,6,2990,and master one more skill and their income would jump exponentially.,2,Positive,Unclear,Unknown Risk,Normal,1.83
+Money Concept,6,2992,technical skills and making money with money is easier than most,2,Positive,Unclear,Unknown Risk,Normal,1.53
+Money Concept,6,2993,"When it comes to money, the only skill most",2,Positive,Unclear,Unknown Risk,Normal,1.25
+Financial Lesson,6,3015,because we knew it would get tons of publicity.,5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Financial Lesson,6,3019,because I was willing to be controversial.,5,Positive,Unclear,Unknown Risk,Normal,2.72
+Money Concept,6,3034,"specialization that is, in order to make more money or get promoted,",2,Positive,Unclear,Unknown Risk,Normal,2.0
+Financial Lesson,6,3065,dad emphasized that I should stay in the Pacific instead of taking ships,5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Financial Lesson,6,3066,"to Europe because he knew that the emerging nations were in Asia, not",5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Financial Lesson,6,3080,"what you need to learn next, he said.",5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Investment Advice,6,3107,investment company invests in South American countries and Asian,3,Neutral,Unclear,Medium Risk,Normal,1.5
+Financial Lesson,6,3111,"Because school does not think financial intelligence is an intelligence,",5,Neutral,Vague / Motivational Advice,Unknown Risk,Normal,2.78
+Money Concept,6,3150,"have corner offices will be able to expect in the way of pension income,",2,Positive,Unclear,Unknown Risk,Normal,2.33
+Money Concept,6,3154,"enough money to live on when theyre older, they can always blow",2,Positive,Unclear,Unknown Risk,Potentially Misleading,1.47
+Financial Lesson,6,3159,"need to make tough decisions such as, Who will live, and who will",5,Neutral,Unclear,Unknown Risk,Normal,3.92
+Money Concept,6,3160,They make those decisions purely on how much money they,2,Positive,Unclear,Unknown Risk,Normal,1.34
+Wealth Creation,6,3167,who have little wealth will die.,4,Negative,Unclear,Unknown Risk,Normal,1.58
+Money Concept,6,3170,"When I speak to adults who want to earn more money, I always",2,Positive,Unclear,Unknown Risk,Potentially Misleading,2.17
+Money Concept,6,3172,"Instead of simply working for the money and security, which I admit",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,6,3178,"than money, in the long run.",2,Neutral,Unclear,Unknown Risk,Normal,0.7
+Financial Lesson,6,3184,"I say, Im not interested in going to the gym, but I go because I want",5,Negative,Unclear,Unknown Risk,Normal,5.0
+Financial Lesson,6,3206,"Personally, I take no sides because I can see the need for and",5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Financial Lesson,6,3209,Because my life would be dedicated,5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,6,3221,protection of their union because their skills are also of limited value,5,Neutral,Unclear,Unknown Risk,Normal,3.57
+Money Concept,6,3227,"hamburger, how come McDonalds makes more money than you?",2,Positive,Unclear,Unknown Risk,Normal,1.5
+Financial Lesson,6,3229,The reason so many talented people are poor is because they,5,Positive,Unclear,Unknown Risk,Normal,3.87
+Financial Lesson,6,3230,focus on building a better hamburger and know little to nothing,5,Positive,Actionable Advice,Unknown Risk,Normal,3.53
+Wealth Creation,6,3243,This is a common case of someone who can build a beautiful,4,Positive,Actionable Advice,Unknown Risk,Normal,3.4
+Money Concept,6,3248,dont want to waste my money.,2,Negative,Unclear,Unknown Risk,Normal,0.8
+Financial Lesson,6,3251,"because of what they know, but because of what they do not know.",5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Financial Lesson,6,3252,They focus on perfecting their skills at building a better hamburger,5,Positive,Actionable Advice,Unknown Risk,Normal,4.58
+Money Concept,6,3288,"Although his salary went up, his choices",2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Financial Lesson,6,3300,They earn that much because they have specialized,5,Positive,Unclear,Unknown Risk,Normal,2.67
+Financial Lesson,6,3315,need to be good teachers as well as good students.,5,Positive,Unclear,Unknown Risk,Normal,4.72
+Financial Lesson,6,3316,we need to be able to give as well as to receive.,5,Positive,Unclear,Unknown Risk,Normal,5.0
+Financial Lesson,6,3318,I know many people who are poor because they are neither good,5,Positive,Unclear,Unknown Risk,Normal,4.22
+Money Concept,6,3323,My rich dad gave lots of money away.,2,Positive,Unclear,Unknown Risk,Normal,1.22
+Money Concept,6,3325,"He knew that to receive money,",2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,6,3326,Giving money is the secret to most great,2,Positive,Unclear,Unknown Risk,Normal,1.16
+Wealth Creation,6,3328,"to take their wealth and increase it, as well as give it away in perpetuity.",4,Neutral,Actionable Advice,Unknown Risk,Normal,3.33
+Money Concept,6,3329,"My educated dad always said, When I have some extra money,",2,Neutral,Unclear,Unknown Risk,Potentially Misleading,1.22
+Money Concept,6,3331,"worked harder to draw more money in, rather than focus on the most",2,Positive,Actionable Advice,Unknown Risk,Normal,1.88
+Financial Lesson,6,3331,"worked harder to draw more money in, rather than focus on the most",5,Positive,Actionable Advice,Unknown Risk,Normal,4.69
+Money Concept,6,3332,"important law of money Give, and you shall receive.",2,Positive,Unclear,Unknown Risk,Normal,1.4
+Money Concept,6,3336,capitalist who loves the game of money making money.,2,Negative,Unclear,Unknown Risk,Normal,1.4
+Assets vs Liabilities,7,3344,abundant asset columns that could produce a large cash flow.,3,Positive,Unclear,Unknown Risk,Normal,2.35
+Money Concept,7,3345,I have never met anyone who really likes losing money.,2,Positive,Unclear,Unknown Risk,Potentially Misleading,1.33
+Money Concept,7,3346,"my years, I have never met a rich person who has never lost money.",2,Positive,Unclear,Unknown Risk,Potentially Misleading,2.14
+Money Concept,7,3348,The fear of losing money is real.,2,Positive,Unclear,Unknown Risk,Normal,0.93
+Money Concept,7,3358,My rich dad understood phobias about money.,2,Positive,Unclear,Unknown Risk,Normal,1.07
+Money Concept,7,3359,Some people are terrified about losing money.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,7,3361,"money was this little rhyme If you hate risk and worry, start early.",2,Negative,Actionable Advice,Unknown Risk,Normal,1.87
+Money Concept,7,3370,money left over to buy much of Los Angeles.,2,Neutral,Actionable Advice,Unknown Risk,Normal,1.1
+Money Concept,7,3372,How do you handle the fear of losing money?,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,7,3380,"like roaches when it comes to money, terrified that someone will shine",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Financial Lesson,7,3387,of financial success was because most people played it too safe.,5,Positive,Unclear,Unknown Risk,Normal,4.05
+Money Concept,7,3395,And Ive never met someone rich who has never lost money.,2,Positive,Unclear,Unknown Risk,Potentially Misleading,1.68
+Financial Lesson,7,3396,"So for most people, the reason they dont win financially is because",5,Positive,Unclear,Unknown Risk,Normal,4.78
+Money Concept,7,3397,the pain of losing money is far greater than the joy of being rich.,2,Positive,Unclear,Unknown Risk,Normal,2.25
+Financial Lesson,7,3402,financially is because stories about his trips to Texas.,5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Money Concept,7,3403,the pain of losing money really want to learn the attitude of how,2,Positive,Vague / Motivational Advice,Unknown Risk,Normal,1.73
+Money Concept,7,3416,"money, he told us this story.",2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Financial Lesson,7,3452,"losing, because they know who they are.",5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Money Concept,7,3455,people are so afraid of losing money that they lose.,2,Negative,Unclear,Unknown Risk,Normal,1.78
+Financial Lesson,7,3459,financially is because they play not to lose.,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Investment Advice,7,3468,and balanced on your investment portfolio is not the way successful,3,Positive,Unclear,Medium Risk,Normal,3.21
+Money Concept,7,3469,If you have little money and you want to,2,Negative,Unclear,Unknown Risk,Normal,1.19
+Financial Lesson,7,3470,"be rich, you must first be focused, not balanced.",5,Positive,Unclear,Unknown Risk,Normal,3.28
+Financial Lesson,7,3472,"To make progress, you must first",5,Positive,Unclear,Unknown Risk,Normal,2.08
+Financial Lesson,7,3477,"If you have any desire to be rich, you must focus.",5,Positive,Unclear,Unknown Risk,Normal,4.2
+Financial Lesson,7,3485,accumulating your nest egg early because it will take time.,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Financial Lesson,7,3488,"If failure inspires you to win, maybe you should go for itbut",5,Positive,Unclear,Unknown Risk,Normal,4.14
+Financial Lesson,7,3494,"I say all this, mentioning Texas and Fran Tarkenton, because",5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Assets vs Liabilities,7,3495,stacking the asset column is easy.,3,Positive,Unclear,Unknown Risk,Normal,1.43
+Assets vs Liabilities,7,3496,your asset column is a game in which attitude plays a major role.,3,Negative,Vague / Motivational Advice,Unknown Risk,Normal,2.53
+Money Concept,7,3506,What if I lose control and I cant pay the money back?,2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,7,3526,If they had invested that money wisely in,2,Positive,Unclear,Unknown Risk,Normal,1.51
+Financial Lesson,7,3534,"Most people are poor because, when it comes to investing, the",5,Neutral,Unclear,Unknown Risk,Normal,3.21
+Financial Lesson,7,3536,"And Chicken Littles are effective, because",5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,7,3541,the best of times to make money.,2,Positive,Unclear,Unknown Risk,Normal,1.56
+Assets vs Liabilities,7,3569,"In another example, I hold a small portion of my assets in",3,Negative,Unclear,Unknown Risk,Normal,2.5
+Money Concept,7,3571,"money, which certainly beats the interest rates banks offer on CDs.",2,Positive,Unclear,Unknown Risk,Normal,1.48
+Money Concept,7,3575,Almost every time I tell someone that I hold my money,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,7,3576,"this way, especially if they have money in CDs, they will tell me its",2,Neutral,Unclear,Unknown Risk,Normal,1.56
+Financial Lesson,7,3577,They tell me why I should not do it.,5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Investment Advice,7,3578,"they get their information, they say from a friend or an investment",3,Neutral,Unclear,Medium Risk,Normal,2.0
+Investment Advice,7,3594,Real estate is a powerful investment tool for anyone seeking,3,Positive,Unclear,Medium Risk,Normal,2.08
+Investment Advice,7,3595,It is a unique investment tool.,3,Positive,Unclear,Medium Risk,Normal,1.38
+Financial Lesson,7,3605,"Rat Race, and they focus on toilets.",5,Neutral,Actionable Advice,Unknown Risk,Normal,1.94
+Financial Lesson,7,3608,"Because I, too, do not want to fix toilets, I shop hard for a property",5,Negative,Unclear,Unknown Risk,Normal,5.38
+Financial Lesson,7,3612,estate since I dont have to fix toilets.,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Financial Lesson,7,3618,"Because I do not want to fix toilets either, I figured out",5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Investment Advice,7,3621,deny themselves the use of this powerful investment vehicle.,3,Positive,Unclear,Medium Risk,Normal,1.95
+Money Concept,7,3624,They dont make money because they choose to not lose,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Financial Lesson,7,3624,They dont make money because they choose to not lose,5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Financial Lesson,7,3641,"smiled because, a month earlier, that little oil company hit oil and",5,Positive,Unclear,Unknown Risk,Normal,3.79
+Financial Lesson,7,3652,"than what they do want, I know the noise in their head must be loud.",5,Neutral,Unclear,Unknown Risk,Normal,4.58
+Money Concept,7,3669,businessman who works hard to earn money.,2,Negative,Unclear,Unknown Risk,Normal,1.0
+Money Concept,7,3695,Do you think were made of money?,2,Neutral,Vague / Motivational Advice,Unknown Risk,Normal,0.78
+Financial Lesson,7,3700,Im buying this for you because I never had this advantage,5,Neutral,Unclear,Unknown Risk,Potentially Misleading,3.06
+Financial Lesson,7,3715,It didnt have to think anymore.,5,Neutral,Vague / Motivational Advice,Unknown Risk,Normal,1.67
+Financial Lesson,7,3722,"spirit is angry, and your lazy mind must defend its lie.",5,Negative,Unclear,Unknown Risk,Normal,4.2
+Financial Lesson,7,3757,New inventions are made because we desire,5,Positive,Unclear,Unknown Risk,Normal,2.21
+Financial Lesson,7,3758,We go to school and study hard because we want,5,Negative,Unclear,Unknown Risk,Normal,3.59
+Financial Lesson,7,3760,"you know you should be doing, then the only thing to ask yourself is,",5,Neutral,Unclear,Unknown Risk,Normal,3.89
+Money Concept,7,3794,But what happens if you dont have enough money?,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Assets vs Liabilities,7,3795,My asset column is far more important to me than,3,Positive,Unclear,Unknown Risk,Normal,2.22
+Money Concept,7,3798,"I just said I pay myself first, even if Im short of money.",2,Positive,Unclear,Unknown Risk,Normal,1.62
+Money Concept,7,3809,more active when it comes to money.,2,Positive,Unclear,Unknown Risk,Normal,0.92
+Money Concept,7,3812,So it is the fear of the government or other people you owe money,2,Negative,Unclear,Unknown Risk,Normal,1.75
+Money Concept,7,3822,extra money is like going to the gym and working out with weights.,2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,7,3823,"more I work my mental money muscles out, the stronger I get.",2,Positive,Unclear,Unknown Risk,Normal,1.6
+Money Concept,7,3828,around all my lifejust because I dont have good money habits.,2,Positive,Unclear,Unknown Risk,Normal,2.08
+Financial Lesson,7,3828,around all my lifejust because I dont have good money habits.,5,Positive,Unclear,Unknown Risk,Normal,5.19
+Money Concept,7,3829,What I know makes me money.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,7,3831,"Every time I have been arrogant, I have lost money.",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,7,3840,"There are many people in the world of money, finances, and",2,Positive,Unclear,Unknown Risk,Normal,1.83
+Money Concept,7,3842,Most people in the money industry are just spouting off sales pitches,2,Positive,Unclear,Unknown Risk,Normal,2.0
+Wealth Creation,8,3846,"I wish I could say acquiring wealth was easy for me, but it wasnt.",4,Positive,Unclear,Unknown Risk,Normal,4.46
+Money Concept,8,3852,"But when it comes to money, it takes",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,8,3857,It lies asleep because our culture has educated us into believing that,5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Money Concept,8,3858,the love of money is the root of all evil.,2,Negative,Unclear,Unknown Risk,Normal,1.39
+Money Concept,8,3860,"profession so we can work for money, but failed to teach us how to have",2,Negative,Unclear,Unknown Risk,Normal,2.5
+Financial Lesson,8,3862,because our company or the government would take care of us when,5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Money Concept,8,3865,"The message is still to work hard, earn money, and spend it,",2,Negative,Unclear,Unknown Risk,Normal,1.72
+Financial Lesson,8,3868,"above dogma, simply because its easier to find a job and work for",5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Money Concept,8,3888,Its easier to just work for money,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Wealth Creation,8,3901,"I will list a few first, the dont wants, for they create the wants.",4,Positive,Actionable Advice,Unknown Risk,Normal,3.46
+Financial Lesson,8,3905,I hated that my dad always missed my football games because,5,Negative,Unclear,Unknown Risk,Potentially Misleading,5.81
+Money Concept,8,3916,I have lost money and been set back many,2,Positive,Unclear,Unknown Risk,Normal,1.25
+Assets vs Liabilities,8,3934,pointed out to me the difference between an asset and a liability.,3,Neutral,Unclear,Unknown Risk,Normal,2.0
+Assets vs Liabilities,8,3936,"all I had to do was learn to acquire assets, real assets.",3,Positive,Unclear,Unknown Risk,Normal,2.4
+Assets vs Liabilities,8,3937,"Mike, had an asset column handed to him, but he still had to choose",3,Neutral,Unclear,Unknown Risk,Normal,2.33
+Assets vs Liabilities,8,3938,Many rich families lose their assets in the next,3,Positive,Unclear,Unknown Risk,Normal,1.94
+Financial Lesson,8,3939,generation simply because there was no one trained to be a good,5,Positive,Unclear,Unknown Risk,Potentially Misleading,4.5
+Money Concept,8,3944,"When I make some money, then Ill think about my",2,Negative,Vague / Motivational Advice,Unknown Risk,Normal,1.67
+Assets vs Liabilities,8,3946,"thoughts of two things One is time, which is your most precious asset.",3,Positive,Unclear,Unknown Risk,Normal,3.25
+Money Concept,8,3947,Having no money should not be an excuse to,2,Neutral,Unclear,Unknown Risk,Normal,1.05
+Financial Lesson,8,3947,Having no money should not be an excuse to,5,Neutral,Unclear,Unknown Risk,Normal,2.62
+Money Concept,8,3949,"do with our time, our money, and what we put in our heads.",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Assets vs Liabilities,8,3952,"In reality, the only real asset you have is your",3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Financial Lesson,8,3962,days long because I like to immerse myself in a subject.,5,Negative,Unclear,Unknown Risk,Normal,3.39
+Financial Lesson,8,3967,I dont have to work for the rest of my life because of,5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Financial Lesson,8,3984,enough to read or listen to what they have to say.,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Financial Lesson,8,3986,"Thats because, if you learn something new, you are then required",5,Positive,Unclear,Unknown Risk,Normal,3.47
+Wealth Creation,8,4001,I take a long view on my wealth.,4,Neutral,Unclear,Unknown Risk,Normal,1.87
+Investment Advice,8,4006,"shocked at people who buy stocks or real estate, but never invest in",3,Negative,Actionable Advice,Medium Risk,Normal,2.71
+Financial Lesson,8,4007,Just because you bought a house or,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Money Concept,8,4014,But I was not after their money I was,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,8,4015,"In some cases, these people who had money",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,8,4016,Ive noticed that my friends with money,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,8,4019,"who are in dire financial straits do not like talking about money,",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,8,4024,Their friends who have no money have never come to them to ask,2,Neutral,Unclear,Unknown Risk,Potentially Misleading,1.44
+Money Concept,8,4029,"comes to money, especially investments, its always, The sky is falling!",2,Neutral,Unclear,Unknown Risk,Potentially Misleading,1.22
+Financial Lesson,8,4037,"Keep your mind open, because both have valid points.",5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Financial Lesson,8,4040,"Not long ago, a friend told me he was excited because he",5,Positive,Unclear,Unknown Risk,Normal,4.0
+Financial Lesson,8,4048,"This is because, in the market, it is usually the crowd that shows up",5,Negative,Unclear,Medium Risk,Normal,4.86
+Financial Lesson,8,4056,for most investors because buying what is not popular is frightening.,5,Neutral,Unclear,Unknown Risk,Normal,3.36
+Investment Advice,8,4059,Wise investors buy an investment when its not,3,Positive,Actionable Advice,Medium Risk,Normal,2.27
+Financial Lesson,8,4066,The reason you want to have rich friends is because,5,Positive,Unclear,Unknown Risk,Normal,3.82
+Money Concept,8,4067,that is where the money is made.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,8,4074,The same is true for making money.,2,Positive,Unclear,Unknown Risk,Normal,0.91
+Financial Lesson,8,4077,"be careful what you learn, because your mind is so powerful that you",5,Neutral,Unclear,Unknown Risk,Normal,3.97
+Financial Lesson,8,4081,you need to study something else.,5,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,8,4082,"When it comes to money, the masses generally have one basic",2,Neutral,Unclear,Unknown Risk,Normal,1.25
+Money Concept,8,4083,formula they learned in school and its this Work for money.,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,8,4085,"people get up, go to work, earn money, pay bills, balance checkbooks,",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,8,4088,its simply a case of changing the formula via which you make money.,2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Financial Lesson,8,4107,"what you know anymore that counts, because often what you know is",5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Money Concept,8,4110,Working hard for money is an old formula born in the day of cavemen.,2,Neutral,Unclear,Unknown Risk,Normal,1.7
+Money Concept,8,4113,"makes no sense to invest, make money, and blow it.",2,Neutral,Actionable Advice,Medium Risk,Normal,1.11
+Investment Advice,8,4113,"makes no sense to invest, make money, and blow it.",3,Neutral,Actionable Advice,Medium Risk,Normal,1.67
+Financial Lesson,8,4127,"people around, not because other people are bullies, but because the",5,Negative,Unclear,Unknown Risk,Normal,3.44
+Financial Lesson,8,4131,"to not focus on their product, service, or widget, but to focus on",5,Neutral,Actionable Advice,Unknown Risk,Normal,3.61
+Money Concept,8,4144,"income statement and balance sheet, I can readily see if people",2,Positive,Unclear,Unknown Risk,Normal,1.47
+Money Concept,8,4152,"Each month, they allocate money to",2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Assets vs Liabilities,8,4153,their asset column before they pay their monthly expenses.,3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Financial Lesson,8,4175,"Because thats what the story, The Richest Man In",5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Money Concept,8,4184,"You may not be weak, but when it comes to money,",2,Negative,Unclear,Unknown Risk,Normal,1.68
+Financial Lesson,8,4187,"creditcard debt, and doodad debt, is because I pay myself first.",5,Positive,Unclear,High Risk,Normal,3.82
+Money Concept,8,4188,reason I minimize my income is because I dont want to pay it to the,2,Neutral,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,8,4188,reason I minimize my income is because I dont want to pay it to the,5,Neutral,Unclear,Unknown Risk,Normal,4.17
+Money Concept,8,4189,"That is why my income comes from my asset column,",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Assets vs Liabilities,8,4189,"That is why my income comes from my asset column,",3,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,8,4190,"If I work for money, the government",2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Assets vs Liabilities,8,4193,"have liabilities that are higher than 99 percent of the population, but I",3,Positive,Unclear,Unknown Risk,Normal,2.71
+Assets vs Liabilities,8,4194,Other people pay for my liabilities.,3,Negative,Unclear,Unknown Risk,Normal,1.12
+Financial Lesson,8,4202,Because those guys do me a favor.,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Money Concept,8,4203,"So I pay myself first, invest the money,",2,Positive,Actionable Advice,Medium Risk,Normal,1.11
+Investment Advice,8,4203,"So I pay myself first, invest the money,",3,Positive,Actionable Advice,Medium Risk,Normal,1.67
+Financial Lesson,8,4208,Dont get into large debt positions that you have to pay for.,5,Positive,Unclear,High Risk,Normal,4.05
+Wealth Creation,8,4211,"When you come up short, let the pressure build and dont dip",4,Neutral,Actionable Advice,Unknown Risk,Normal,2.67
+Money Concept,8,4213,"money, and then pay your bills.",2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,8,4214,ability to make more money as well as your financial intelligence.,2,Positive,Unclear,Unknown Risk,Normal,1.53
+Money Concept,8,4216,brain to create more income while staunchly defending the assets in my,2,Positive,Actionable Advice,Unknown Risk,Normal,2.0
+Assets vs Liabilities,8,4216,brain to create more income while staunchly defending the assets in my,3,Positive,Actionable Advice,Unknown Risk,Normal,3.0
+Wealth Creation,8,4216,brain to create more income while staunchly defending the assets in my,4,Positive,Actionable Advice,Unknown Risk,Normal,4.0
+Assets vs Liabilities,8,4218,was like a good soldier defending the fortFort Assets.,3,Positive,Unclear,Unknown Risk,Normal,2.55
+Money Concept,8,4221,"create more money, not to pay bills.",2,Positive,Actionable Advice,Unknown Risk,Normal,1.17
+Wealth Creation,8,4221,"create more money, not to pay bills.",4,Positive,Actionable Advice,Unknown Risk,Normal,2.33
+Money Concept,8,4225,"A good one is to cut expenses, put your money in the bank, pay",2,Positive,Unclear,Unknown Risk,Normal,2.64
+Money Concept,8,4226,"more than your fair share of income tax, buy safe mutual funds, and take",2,Positive,Actionable Advice,Unknown Risk,Normal,2.44
+Financial Lesson,8,4239,"Because if, and I do mean if, the people are",5,Negative,Unclear,Unknown Risk,Normal,3.65
+Money Concept,8,4240,"professionals, their services should make you money.",2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Financial Lesson,8,4240,"professionals, their services should make you money.",5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Money Concept,8,4241,"money they make, the more money I make.",2,Positive,Unclear,Unknown Risk,Normal,1.33
+Financial Lesson,8,4243,"broker should provide you with information, as well as take the time to",5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Money Concept,8,4245,"me when I had little or no money, and I am still with them today.",2,Negative,Unclear,Unknown Risk,Normal,1.98
+Money Concept,8,4247,money I can make because of the information they provide.,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Financial Lesson,8,4247,money I can make because of the information they provide.,5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Money Concept,8,4248,it when my real estate broker or stockbroker makes a lot of money,2,Positive,Unclear,Unknown Risk,Normal,1.73
+Money Concept,8,4249,because that usually means I made a lot of money.,2,Negative,Unclear,Unknown Risk,Normal,1.39
+Financial Lesson,8,4249,because that usually means I made a lot of money.,5,Negative,Unclear,Unknown Risk,Normal,3.47
+Money Concept,8,4250,"A good broker saves me time, in addition to making me money",2,Positive,Unclear,Unknown Risk,Normal,2.27
+Financial Lesson,8,4254,so I do not have to be.,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Financial Lesson,8,4255,People who sell their house on their own must not value their time,5,Positive,Unclear,Unknown Risk,Normal,5.78
+Money Concept,8,4257,time to make more money or spend it with those I love?,2,Positive,Unclear,Unknown Risk,Normal,2.0
+Assets vs Liabilities,8,4261,people in the expense column and stiffing people in the asset column.,3,Neutral,Unclear,Unknown Risk,Normal,2.0
+Financial Lesson,8,4274,switched because we did not love the same business.,5,Negative,Unclear,Medium Risk,Normal,2.81
+Assets vs Liabilities,8,4276,"spend the time educating you, and they could be the best asset you find.",3,Positive,Unclear,Unknown Risk,Normal,4.67
+Financial Lesson,8,4278,"about is cutting their commissions, then why should they want to help",5,Negative,Unclear,Unknown Risk,Normal,5.33
+Financial Lesson,8,4282,"failing to get promoted, because they know how to work with people",5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Assets vs Liabilities,8,4294,"In the world of the asset column, being an Indian giver is vital to",3,Neutral,Unclear,Unknown Risk,Normal,2.57
+Investment Advice,8,4308,My investment company uses this condominium,3,Neutral,Unclear,Medium Risk,Normal,1.0
+Money Concept,8,4312,I had my money back in about three years.,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,8,4313,"asset, which pumps money out for me, month in and month out.",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Assets vs Liabilities,8,4313,"asset, which pumps money out for me, month in and month out.",3,Neutral,Unclear,Unknown Risk,Normal,2.0
+Money Concept,8,4315,recommends I move a sizable amount of money into the stock of a,2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,8,4320,"the market, because my initial money is back and ready to work on",2,Neutral,Unclear,Medium Risk,Normal,1.54
+Financial Lesson,8,4320,"the market, because my initial money is back and ready to work on",5,Neutral,Unclear,Medium Risk,Normal,3.85
+Money Concept,8,4321,"So my money goes in, and then it comes out, and I own",2,Positive,Unclear,Unknown Risk,Normal,2.31
+Assets vs Liabilities,8,4322,an asset that was technically free.,3,Positive,Unclear,Unknown Risk,Normal,1.4
+Money Concept,8,4323,"True, I have lost money on many occasions, but I only play with",2,Positive,Unclear,Unknown Risk,Normal,1.85
+Money Concept,8,4324,money I can afford to lose.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,8,4327,But I limit my losses to only the money I have in,2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,8,4328,People who hate risk put their money in the bank.,2,Negative,Unclear,Unknown Risk,Normal,2.0
+Money Concept,8,4331,"your money back and, in most instances, you dont get anything for",2,Positive,Unclear,Unknown Risk,Normal,1.67
+Financial Lesson,8,4332,"On every one of my investments, there must be an upside,",5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Financial Lesson,8,4335,"must be limited risk, or a lowrisk idea.",5,Neutral,Unclear,Unknown Risk,Normal,2.38
+Financial Lesson,8,4337,"McDonalds fame, sold hamburger franchises, not because he loved",5,Positive,Unclear,Unknown Risk,Normal,4.25
+Financial Lesson,8,4338,"hamburgers, but because he wanted the real estate under the franchise",5,Positive,Unclear,Unknown Risk,Normal,3.67
+Financial Lesson,8,4339,So wise investors must look at more than ROI.,5,Positive,Unclear,Unknown Risk,Normal,4.0
+Money Concept,8,4340,the assets they get for free once they get their money back.,2,Positive,Unclear,Unknown Risk,Normal,1.6
+Assets vs Liabilities,8,4340,the assets they get for free once they get their money back.,3,Positive,Unclear,Unknown Risk,Normal,2.4
+Assets vs Liabilities,8,4341,Use assets to buy luxuries the power of focus,3,Neutral,Actionable Advice,Unknown Risk,Normal,1.5
+Financial Lesson,8,4349,"Do you think I should let him do it, or should I just buy him a car?",5,Neutral,Actionable Advice,Unknown Risk,Normal,4.72
+Money Concept,8,4356,use my money instead of his college money.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,8,4358,The money came with a hitch.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,8,4359,"Well, first we played your CASHFLOW game.",2,Neutral,Unclear,Unknown Risk,Normal,0.84
+Money Concept,8,4360,a long discussion about the wise use of money.,2,Positive,Unclear,Unknown Risk,Normal,1.32
+Money Concept,8,4364,"Once he had made 6,000 with the 3,000, the money would be his",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,8,4373,"He knows that if he loses that money,",2,Negative,Unclear,Unknown Risk,Normal,1.16
+Financial Lesson,8,4376,"uninterested in getting a car, because hes found a game that is more fun.",5,Positive,Unclear,Unknown Risk,Normal,4.41
+Money Concept,8,4377,What happens if he loses all the money?,2,Negative,Unclear,Unknown Risk,Normal,1.16
+Money Concept,8,4382,a new respect for the power of money.,2,Positive,Unclear,Unknown Risk,Normal,1.01
+Assets vs Liabilities,8,4384,the process of developing cash flow from an asset column is easy in,3,Positive,Unclear,Unknown Risk,Normal,3.11
+Money Concept,8,4385,"theory, whats hard is the mental fortitude to direct money to the",2,Neutral,Unclear,Unknown Risk,Normal,1.46
+Money Concept,8,4387,consumer world to simply blow money out the expense column.,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,8,4388,"With weak mental fortitude, that money flows into the paths of",2,Negative,Unclear,Unknown Risk,Normal,1.51
+Money Concept,8,4391,to direct money to make more money.,2,Positive,Unclear,Unknown Risk,Normal,1.01
+Money Concept,8,4398,We go to school to learn a profession so we can work for money.,2,Neutral,Unclear,Unknown Risk,Normal,1.56
+Money Concept,8,4399,It is my opinion that its just as important to learn how to have money,2,Positive,Unclear,Unknown Risk,Normal,2.33
+Assets vs Liabilities,8,4402,Instead of choosing to focus in the liability,3,Neutral,Unclear,Unknown Risk,Normal,1.33
+Assets vs Liabilities,8,4403,"column, I chose to focus in the asset column.",3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Money Concept,8,4405,"Too often today, we focus on borrowing money to get the things",2,Neutral,Actionable Advice,Unknown Risk,Normal,1.33
+Financial Lesson,8,4405,"Too often today, we focus on borrowing money to get the things",5,Neutral,Actionable Advice,Unknown Risk,Normal,3.33
+Money Concept,8,4406,we want instead of focusing on creating money.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,8,4412,people use the power of money against themselves.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,8,4413,"intelligence is low, money will run all over you.",2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,8,4414,"If money is smarter than you, you will work for it all your life.",2,Neutral,Unclear,Unknown Risk,Normal,1.56
+Money Concept,8,4415,"To be the master of money, you need to be smarter than it.",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Financial Lesson,8,4415,"To be the master of money, you need to be smarter than it.",5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Money Concept,8,4416,money will do as it is told.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,8,4454,"He usually said that he would give when he had some extra money,",2,Negative,Unclear,Unknown Risk,Normal,1.62
+Money Concept,8,4456,My rich dad gave money as well as education.,2,Positive,Unclear,Unknown Risk,Normal,1.38
+Financial Lesson,8,4457,"If you want something, you first need to give, he would",5,Positive,Unclear,Unknown Risk,Normal,3.82
+Money Concept,8,4458,"When he was short of money, he gave money to his church",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,8,4462,"That is true for money, a smile, love, or",2,Positive,Unclear,Unknown Risk,Normal,1.38
+Money Concept,8,4467,"I want money, so I give money, and",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,8,4472,"a saying years ago that went God does not need to receive, but",5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Money Concept,8,4476,"whenever I have felt needy or short of money or short of help, I simply",2,Neutral,Unclear,Unknown Risk,Normal,1.67
+Money Concept,8,4483,"when it comes to money, love, happiness, sales, and contacts, all one",2,Positive,Unclear,Unknown Risk,Normal,2.13
+Money Concept,8,4492,"to learn about money, teach it to someone else.",2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Financial Lesson,8,4504,You only need to be generous with what,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Financial Lesson,9,4545,needing a job simply because of the courses I took.,5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Money Concept,9,4547,"wasting my money, and yet theyre still at the same job.",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Financial Lesson,9,4569,"not at the offer, but just because someone was interested.",5,Positive,Unclear,Unknown Risk,Normal,3.47
+Financial Lesson,9,4589,"For there to be profit in a deal, there must be two",5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Investment Advice,9,4592,"So when I jog, I jog a neighborhood I might like to invest in.",3,Neutral,Actionable Advice,Medium Risk,Normal,2.33
+Investment Advice,9,4621,My neighbor thought that the 500 for a real estate investment,3,Positive,Unclear,Medium Risk,Normal,2.2
+Money Concept,9,4622,"He said he could not afford the money,",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,9,4626,He had the money but did not have the time.,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Financial Lesson,9,4637,because most business people love big spenders.,5,Positive,Unclear,Medium Risk,Normal,2.59
+Financial Lesson,9,4641,different dealers and negotiated a great deal because we wanted,5,Positive,Unclear,Unknown Risk,Normal,3.89
+Financial Lesson,9,4643,"people remain small because they think small, act alone, or",5,Negative,Vague / Motivational Advice,Unknown Risk,Normal,3.47
+Financial Lesson,9,4650,"As repeated many times throughout the book, you must take",5,Positive,Unclear,Unknown Risk,Normal,4.17
+Money Concept,10,4663,save money for his four childrens college educations.,2,Neutral,Actionable Advice,Low Risk,Normal,0.89
+Money Concept,10,4669,with some of the money in his college fund.,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Financial Lesson,10,4677,The owner had been downsized and needed to sell that day because he,5,Neutral,Unclear,Unknown Risk,Normal,3.61
+Money Concept,10,4701,"month in income, again, going into the college fund.",2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Assets vs Liabilities,10,4705,"then use the underlying asset, wrapped in his legal entity, to pay for his",3,Positive,Unclear,Unknown Risk,Normal,2.8
+Investment Advice,10,4706,"As a result of this successful investment strategy, he will be",3,Positive,Unclear,Medium Risk,Normal,3.21
+Money Concept,10,4709,insights into utilizing the power of money to work for you.,2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,10,4711,money to make money is the thinking of financially unsophisticated,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,10,4713,learned the science of money making money.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,10,4714,"If you want more money, simply change",2,Positive,Unclear,Unknown Risk,Normal,0.97
+Money Concept,10,4719,"amass a lot of money to get into a big deal, but to me that is foolish.",2,Neutral,Unclear,Unknown Risk,Normal,1.89
+Money Concept,10,4724,Education and wisdom about money are important.,2,Positive,Unclear,Unknown Risk,Normal,1.09
+Assets vs Liabilities,10,4725,"into a onemilliondollar asset producing 5,000 a month cash flow in",3,Neutral,Unclear,Unknown Risk,Normal,1.83
+Financial Lesson,10,4727,"learn, because its not that hard.",5,Negative,Unclear,Unknown Risk,Normal,2.15
+Money Concept,10,4734,"Learn to have money work hard for you, and your",2,Negative,Unclear,Unknown Risk,Normal,1.44
+Money Concept,10,4736,"In the world of accounting, there are three different types of income",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,10,4739,"When my rich dad said, The rich dont work for money.",2,Positive,Unclear,Unknown Risk,Normal,1.68
+Money Concept,10,4740,"They have their money work for them, he was talking about passive",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,10,4741,"Passive income, in most cases, is income",2,Positive,Unclear,Unknown Risk,Normal,1.17
+Assets vs Liabilities,10,4742,derived from paper assets such as stocks and bonds.,3,Neutral,Unclear,Unknown Risk,Normal,1.5
+Money Concept,10,4743,"is the income that makes Bill Gates the richest man in the world, not",2,Neutral,Unclear,Unknown Risk,Normal,1.56
+Money Concept,10,4745,ability to convert earned income into passive income or portfolio,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,10,4747,The leasttaxed income is passive income.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,10,4748,another reason why you want your money working hard for you.,2,Negative,Unclear,Unknown Risk,Normal,1.58
+Money Concept,10,4749,government taxes the income you work hard for more than the income,2,Positive,Unclear,Unknown Risk,Normal,1.47
+Money Concept,10,4750,"In my second book, Rich Dads CASHFLOW Quadrant, I explain",2,Positive,Unclear,Unknown Risk,Normal,1.32
+Money Concept,10,4754,CASHFLOW Quadrant is written about the core differences of these,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,10,4759,earned income into passive and portfolio income.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,10,4760,"say, All a real investor does is convert earned income into passive",2,Positive,Unclear,Unknown Risk,Normal,1.6
+Wealth Creation,10,4762,The key to financial freedom and great wealth is a persons ability to,4,Positive,Unclear,Unknown Risk,Normal,3.66
+Money Concept,10,4763,convert earned income into passive andor portfolio income.,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Financial Lesson,10,4766,We continue to work because we choose to.,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Money Concept,10,4767,estate investment company for passive income and participate in private,2,Neutral,Unclear,Medium Risk,Normal,1.11
+Investment Advice,10,4767,estate investment company for passive income and participate in private,3,Neutral,Unclear,Medium Risk,Normal,1.67
+Money Concept,10,4768,placements and initial public offerings of stock for portfolio income.,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Wealth Creation,10,4769,We also went back to work to build a financialeducation company,4,Neutral,Actionable Advice,Unknown Risk,Normal,2.44
+Wealth Creation,10,4770,so that we can continue to create and publish books and games.,4,Neutral,Actionable Advice,Unknown Risk,Normal,2.67
+Money Concept,10,4772,"dad taught me, the skills of converting earned income into passive and",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Wealth Creation,10,4773,The games we create are important because they teach what books,4,Positive,Actionable Advice,Unknown Risk,Normal,3.42
+Financial Lesson,10,4773,The games we create are important because they teach what books,5,Positive,Actionable Advice,Unknown Risk,Normal,4.28
+Money Concept,10,4775,Our CASHFLOW games for adults and,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,10,4776,CASHFLOW for Kids game are designed to teach players the basic,2,Negative,Unclear,Unknown Risk,Normal,1.47
+Money Concept,10,4777,investment skills of converting earned income into passive and,2,Neutral,Unclear,Medium Risk,Normal,1.0
+Investment Advice,10,4777,investment skills of converting earned income into passive and,3,Neutral,Unclear,Medium Risk,Normal,1.5
+Money Concept,10,4785,"to make money when the market goes up, as well as when the market",2,Neutral,Unclear,Medium Risk,Normal,1.56
+Money Concept,10,4786,"As my rich dad would say, A real investor makes money",2,Positive,Unclear,Unknown Risk,Normal,1.57
+Money Concept,10,4789,One of the reasons they make more money is simply because,2,Positive,Unclear,Unknown Risk,Normal,1.53
+Financial Lesson,10,4789,One of the reasons they make more money is simply because,5,Positive,Unclear,Unknown Risk,Normal,3.82
+Financial Lesson,10,4791,selfconfidence because they are less afraid of losing.,5,Negative,Unclear,Unknown Risk,Normal,3.07
+Money Concept,10,4792,average investor does not make as much money because they are so afraid,2,Negative,Unclear,Unknown Risk,Normal,1.71
+Financial Lesson,10,4792,average investor does not make as much money because they are so afraid,5,Negative,Unclear,Unknown Risk,Normal,4.27
+Money Concept,10,4794,"themselves from losses, and that is what CASHFLOW 202 teaches.",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Financial Lesson,10,4795,Average investors think investing is risky because they have not,5,Negative,Vague / Motivational Advice,Unknown Risk,Normal,3.19
+Investment Advice,10,4801,"expensive, which poses the question of ROI, the return on investment,",3,Negative,Unclear,Medium Risk,Normal,2.75
+Money Concept,10,4806,"hard all your life for earned income, paying excessive taxes, and then",2,Negative,Unclear,Unknown Risk,Normal,1.69
+Money Concept,10,4807,living in terror of losing all of your money in the investment markets.,2,Neutral,Unclear,Medium Risk,Normal,1.44
+Investment Advice,10,4807,living in terror of losing all of your money in the investment markets.,3,Neutral,Unclear,Medium Risk,Normal,2.17
+Financial Lesson,10,4809,"my rich dad saying, If you want to be rich, you must know what kind",5,Positive,Unclear,Unknown Risk,Normal,6.04
+Money Concept,10,4810,"of income to work hard for, how to keep it, and how to protect it from",2,Negative,Unclear,Unknown Risk,Normal,2.3
+Wealth Creation,10,4811,That is the key to great wealth.,4,Positive,Unclear,Unknown Risk,Normal,2.18
+Money Concept,10,4820,kind of income to work hard for.,2,Positive,Unclear,Unknown Risk,Normal,0.9
+Investment Advice,10,4823,the investment skills of how to acquire the different incomes is basic,3,Neutral,Unclear,Medium Risk,Normal,2.0
+Wealth Creation,10,4824,education for anyone who strives to acquire great wealth and achieve,4,Positive,Unclear,Unknown Risk,Normal,4.4
+Money Concept,10,4827,They know how to have money work hard for them.,2,Negative,Unclear,Unknown Risk,Normal,1.44
+Money Concept,10,4828,"Rich dad said, Ordinary earned income is money you work for,",2,Neutral,Unclear,Unknown Risk,Normal,1.3
+Money Concept,10,4829,and passive and portfolio income is money working for you.,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Assets vs Liabilities,10,4836,"on liabilities, and you join the middle class.",3,Neutral,Unclear,Unknown Risk,Normal,1.33
+Investment Advice,10,4837,Invest it in your mind and,3,Neutral,Actionable Advice,Medium Risk,Normal,1.0
+Assets vs Liabilities,10,4838,"learn how to acquire assets, and you will be choosing wealth as your",3,Neutral,Unclear,Unknown Risk,Normal,2.17
+Wealth Creation,10,4838,"learn how to acquire assets, and you will be choosing wealth as your",4,Neutral,Unclear,Unknown Risk,Normal,2.89
+Wealth Creation,10,4844,I wish you great wealth and much happiness with this fabulous,4,Positive,Unclear,Unknown Risk,Normal,3.99
+Money Concept,10,4847,around the world think about money.,2,Neutral,Vague / Motivational Advice,Unknown Risk,Normal,0.67
+Wealth Creation,10,4849,who believes the world needs more entrepreneurs who will create jobs.,4,Positive,Actionable Advice,Unknown Risk,Normal,3.67
+Money Concept,10,4850,"With perspectives on money and investing that often contradict conventional wisdom,",2,Negative,Unclear,Unknown Risk,Normal,1.4
+Money Concept,10,4854,"company, and creators of the CASHFLOW games.",2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,10,4859,"ideas related to money, investing, finance, and economicsand has shared his personal",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Assets vs Liabilities,10,4861,His core principles and messageslike your house is not an asset and,3,Neutral,Unclear,Unknown Risk,Normal,2.0
+Investment Advice,10,4862,invest for cash flow and savers are losershave ignited a firestorm of criticism and,3,Neutral,Actionable Advice,Medium Risk,Normal,2.33
+Money Concept,10,4865,"His point of view is that old advicego to college, get a good job, save money, get",2,Positive,Actionable Advice,Low Risk,Normal,2.64
+Investment Advice,10,4866,"out of debt, invest for the long term, and diversifyhas become obsolete advice in",3,Neutral,Actionable Advice,High Risk,Normal,2.45
+Money Concept,10,4887," See the world of money, business, and investing",2,Neutral,Unclear,Medium Risk,Normal,0.89
+Money Concept,10,4888,Change your way of thinking about money and life with,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Wealth Creation,10,4892,"Rich Dads Conspiracy of the Rich, and learn how the ultrarich steal your wealth",4,Positive,Unclear,Unknown Risk,Normal,4.28
+Money Concept,10,4912,"A Wall Street Journal Bestseller, Rich Dads CASHFLOW Quadrant",2,Positive,Unclear,Unknown Risk,Normal,1.38
+Money Concept,10,4913,"In Rich Dads CASHFLOW Quadrant, the sequel to Robert Kiyosakis smash hit,",2,Positive,Unclear,Unknown Risk,Normal,1.83
+Money Concept,10,4914,"Rich Dad Poor Dad, you learn how the role you play in the world of money",2,Neutral,Unclear,Unknown Risk,Normal,1.8
+Money Concept,10,4919,Rich Dads CASHFLOW Quadrant is the perfect guide,2,Positive,Unclear,Unknown Risk,Normal,1.5
+Wealth Creation,10,4930,The path to wealth is the knowledge learned along the way.,4,Neutral,Unclear,Unknown Risk,Normal,2.44
+Investment Advice,10,4936,advanced classes in the investment category of your choice.,3,Positive,Unclear,Medium Risk,Normal,2.1
+Money Concept,10,4946,"money, and placing them on the right financial",2,Positive,Unclear,Unknown Risk,Normal,1.02
+Assets vs Liabilities,10,4947, The difference between assets and liabilities,3,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,10,4957,"When it comes to money, men and women",2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Money Concept,10,4959,when it comes to money and investing.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,10,4960,is a book on money uniquely for women.,2,Positive,Unclear,Unknown Risk,Normal,1.22
+Wealth Creation,10,4963,and encourage women to create financial,4,Neutral,Actionable Advice,Unknown Risk,Normal,1.33
+Financial Lesson,10,4967,"Today, more than ever, women need to be",5,Positive,Unclear,Unknown Risk,Normal,3.33
+Money Concept,10,4972,The CASHFLOW for Kids game was,2,Negative,Unclear,Unknown Risk,Normal,0.93
+Money Concept,10,4976,CASHFLOW for Kids teaches you the difference,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Assets vs Liabilities,10,4977,between an asset and a liability and the,3,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,10,4980,Play CASHFLOW for Kids at home with your,2,Neutral,Unclear,Unknown Risk,Normal,0.89
+Assets vs Liabilities,10,4998,bold statement that your house is not an asset.,3,Positive,Unclear,Unknown Risk,Normal,2.0
+Money Concept,10,4999,"money and investing were met with skepticism, criticism, and outrage.",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,10,5008,"In preparing the 2011 edition of Rich Dads CASHFLOW Quadrant,",2,Positive,Unclear,Unknown Risk,Normal,1.53
+Investment Advice,10,5010,"the test of time, and that the investment landscape, the world in which",3,Neutral,Unclear,Medium Risk,Normal,2.17
+Money Concept,6,5017,You Cannot See Money with Your Eyes...............................,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Financial Lesson,9,5036,I did not want to be a teacher because I did not like school.,5,Neutral,Unclear,Unknown Risk,Normal,3.89
+Financial Lesson,9,5037,to be a writer because I failed English twice.,5,Negative,Unclear,Unknown Risk,Normal,3.12
+Financial Lesson,9,5039,MBA program because I could not stand accounting.,5,Neutral,Unclear,Unknown Risk,Normal,2.22
+Financial Lesson,9,5042,I personally teach around the world because I love,5,Positive,Unclear,Unknown Risk,Normal,3.12
+Financial Lesson,9,5043,"Although I failed English twice because I could not write,",5,Negative,Unclear,Unknown Risk,Normal,3.47
+Money Concept,9,5049,"more irony, Rich Dad Poor Dad and my CASHFLOW board game are",2,Neutral,Unclear,Unknown Risk,Normal,1.36
+Financial Lesson,9,5051,So what does this have to do with the question What is your goal,5,Neutral,Unclear,Unknown Risk,Normal,3.89
+Money Concept,9,5055,"not your profession, how much money you make, your title, or your",2,Positive,Unclear,Unknown Risk,Normal,1.6
+Money Concept,9,5068,This CASHFLOW Quadrant book is important because it is about,2,Positive,Unclear,Unknown Risk,Normal,1.56
+Financial Lesson,9,5068,This CASHFLOW Quadrant book is important because it is about,5,Positive,Unclear,Unknown Risk,Normal,3.89
+Financial Lesson,9,5120,education because I was not taking it for credits or grades.,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Financial Lesson,9,5158,I cried a lot because I had a lot to cry about.,5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Financial Lesson,9,5159,seen things no one should ever be asked to do.,5,Neutral,Unclear,Unknown Risk,Potentially Misleading,2.78
+Money Concept,9,5200,Why do schools teach us little about money?,2,Negative,Unclear,Unknown Risk,Normal,1.06
+Money Concept,9,5215,"We all know people who make a lot of money, but hate their",2,Negative,Unclear,Unknown Risk,Normal,2.6
+Money Concept,9,5216,We also know people who do not make a lot of money and,2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,9,5217,And we all know people who just work for money.,2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Financial Lesson,9,5226,"because he had a family, kids, a mortgage, and bills to pay.",5,Neutral,Unclear,Unknown Risk,Normal,3.33
+Money Concept,9,5234,"He made a lot of money via his professional training, but he was",2,Neutral,Unclear,Unknown Risk,Normal,1.59
+Money Concept,9,5251,"available to anyone who wanted to learn, regardless of how much money",2,Positive,Unclear,Unknown Risk,Normal,1.73
+Money Concept,9,5253,Dad Company started with the CASHFLOW game.,2,Negative,Unclear,Unknown Risk,Normal,1.09
+Money Concept,9,5257,The CASHFLOW game is now translated into over sixteen,2,Negative,Unclear,Unknown Risk,Normal,1.4
+Financial Lesson,9,5272,But you have to have a job.,5,Neutral,Unclear,Unknown Risk,Normal,1.94
+Money Concept,9,5274,They make a lot of money.,2,Neutral,Unclear,Unknown Risk,Normal,0.67
+Money Concept,9,5275,Why is money so important to you?,2,Positive,Unclear,Unknown Risk,Normal,1.09
+Financial Lesson,9,5276,I mention emotional and spiritual development because that is,5,Neutral,Unclear,Unknown Risk,Normal,2.5
+Financial Lesson,9,5280,who are overweight do not eat because they are hungry.,5,Neutral,Unclear,Unknown Risk,Normal,2.78
+Money Concept,9,5300,students fail in the world of money.,2,Negative,Unclear,Unknown Risk,Normal,1.17
+Financial Lesson,9,5306,A students are A students simply because they made the fewest,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Financial Lesson,9,5318,is because they fail to fail enough times.,5,Negative,Unclear,Unknown Risk,Normal,2.96
+Financial Lesson,9,5319,one of the reasons so many people cling to job security is because they,5,Positive,Unclear,Unknown Risk,Normal,5.83
+Money Concept,9,5325,The reason I created the CASHFLOW game is because the game,2,Negative,Unclear,Unknown Risk,Normal,1.71
+Financial Lesson,9,5325,The reason I created the CASHFLOW game is because the game,5,Negative,Unclear,Unknown Risk,Normal,4.28
+Financial Lesson,9,5327,"reading or lecture, simply because the game involves the body, mind,",5,Negative,Unclear,Unknown Risk,Normal,3.67
+Money Concept,9,5330,"possible with play money, and then learn from those mistakes.",2,Neutral,Unclear,Unknown Risk,Normal,1.11
+Money Concept,9,5331,this is a more humane way to learn about money.,2,Positive,Unclear,Unknown Risk,Normal,1.67
+Money Concept,9,5332,"Today, there are thousands of CASHFLOW clubs all over the world.",2,Neutral,Unclear,Unknown Risk,Normal,1.22
+Money Concept,9,5333,One reason why CASHFLOW clubs are important is because they are,2,Positive,Unclear,Unknown Risk,Normal,1.71
+Financial Lesson,9,5333,One reason why CASHFLOW clubs are important is because they are,5,Positive,Unclear,Unknown Risk,Normal,4.28
+Money Concept,9,5335,"a CASHFLOW club, you get to meet people like you, people who are",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,9,5340,"and will learn from your mistakes, using play money.",2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,9,5341,CASHFLOW clubs are not for those who want to get rich quick.,2,Positive,Unclear,Unknown Risk,Normal,1.81
+Money Concept,9,5342,"CASHFLOW clubs are there to support the longterm mental, emotional,",2,Neutral,Unclear,Unknown Risk,Normal,1.17
+Assets vs Liabilities,9,5346,better idea of what your next step should be and which of the four asset,3,Positive,Unclear,Unknown Risk,Normal,3.12
+Financial Lesson,9,5346,better idea of what your next step should be and which of the four asset,5,Positive,Unclear,Unknown Risk,Normal,5.21
+Assets vs Liabilities,9,5347,"classes business, real estate, paper assets, or commodities is best for you.",3,Positive,Unclear,Medium Risk,Normal,3.2
+Money Concept,9,5355,"I love what I do, but I wish I could make more money.",2,Positive,Unclear,Unknown Risk,Normal,2.17
+Financial Lesson,9,5369,"And like my sister, the nun, just because I am a",5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Financial Lesson,9,5370,teacher does not mean I have to be a poor teacher.,5,Negative,Unclear,Unknown Risk,Normal,3.43
+Money Concept,0,5373,based on where their money comes from.,2,Neutral,Unclear,Unknown Risk,Normal,0.78
+Money Concept,0,5375,"the road, Rich Dads CASHFLOW Quadrant was written for you.",2,Positive,Unclear,Unknown Risk,Normal,1.53
+Money Concept,0,5383,reside on the left side of the CASHFLOW Quadrant.,2,Neutral,Unclear,Unknown Risk,Normal,1.0
+Money Concept,0,5385,The CASHFLOW Quadrant is an easy way to categorize people,2,Positive,Unclear,Unknown Risk,Normal,1.59
+Money Concept,0,5387,"CASHFLOW Quadrant is unique, and the people within each one",2,Positive,Unclear,Unknown Risk,Normal,1.53
+Financial Lesson,0,5393,Successful Es need to become successful Is to ensure their financial,5,Positive,Unclear,Unknown Risk,Normal,4.58
+Money Concept,0,5397,the different lessons my two dads taught me about money and life,2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Wealth Creation,0,5410,"He said, Go to school, graduate, build businesses, and become a",4,Neutral,Actionable Advice,Unknown Risk,Normal,2.44
+Wealth Creation,0,5421,me to great wealth and financial freedom.,4,Positive,Unclear,Unknown Risk,Normal,2.18
+Money Concept,0,5423,"difference between the left side of the CASHFLOW Quadrant, the E and",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,0,5436,"money as he labored morning to dusk, hauling water from the lake with",2,Neutral,Unclear,Unknown Risk,Normal,1.44
+Money Concept,0,5440,"It was hard work, but he was very happy to be making money and for",2,Positive,Unclear,Unknown Risk,Normal,2.26
+Financial Lesson,0,5454,Ed could only deliver water on weekdays because he didnt want,5,Neutral,Unclear,Unknown Risk,Normal,3.06
+Financial Lesson,0,5463,Hurry back because someday this business will belong to you.,5,Neutral,Unclear,Medium Risk,Normal,2.78
+Financial Lesson,0,5467,other villages must need water too.,5,Negative,Unclear,Unknown Risk,Normal,1.87
+Money Concept,0,5473,"people consume billions of buckets of water, and all that money pours",2,Neutral,Unclear,Unknown Risk,Normal,1.33
+Money Concept,0,5474,Bill developed a pipeline to deliver money to,2,Neutral,Unclear,Unknown Risk,Normal,0.98
+Wealth Creation,0,5486,ready to build pipelines for cash to flow into their pockets.,4,Positive,Actionable Advice,Unknown Risk,Normal,2.93
+Financial Lesson,0,5494,"more about who you have to be, instead of what you have to do.",5,Positive,Unclear,Unknown Risk,Normal,5.83
+Money Concept,0,5496,the right side of the CASHFLOW Quadrant.,2,Positive,Unclear,Unknown Risk,Normal,1.0
+Money Concept,0,5499,"Throughout Rich Dads CASHFLOW Quadrant, I continue to",2,Positive,Unclear,Unknown Risk,Normal,1.22
+Financial Lesson,0,5501,"on the right side, the B and Iquadrant side, you must be smarter",5,Positive,Unclear,Unknown Risk,Normal,4.64
+Financial Lesson,0,5503,"be a B or I, you must be able to control the direction of your cash flow.",5,Positive,Unclear,Unknown Risk,Normal,7.08
+Wealth Creation,0,5505,their lives to move beyond job security and begin to build their own,4,Positive,Actionable Advice,Unknown Risk,Normal,4.62
+>>>>>>> 02f1854b0c835b036860b680a200cc5273b30b4b

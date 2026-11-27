@@ -1,4 +1,11 @@
+<<<<<<< HEAD
 pandas==3.1.1
 matplotlib==3.11.2
 streamlit==1.67.0
 plotly>=6.0.0
+=======
+pandas
+matplotlib
+streamlit
+textblob
+>>>>>>> 02f1854b0c835b036860b680a200cc5273b30b4b

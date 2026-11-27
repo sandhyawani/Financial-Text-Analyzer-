@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Financial Text Analyzer
 
 A Python project that extracts finance-related sentences from a plain-text book,
